@@ -1,6 +1,6 @@
 {
   "source": "YouTube Data API v3",
-  "updated_at": "2026-12-05T18:17:16+00:00",
+  "updated_at": "2026-12-06T00:22:40+00:00",
   "countries": {
     "korea": {
       "country": "korea",
@@ -17,12 +17,12 @@
           "channel": "CODE KUNST - Topic",
           "thumbnail": "https://i.ytimg.com/vi/12s3TIigzeI/mqdefault.jpg",
           "published_at": "2026-12-03T09:02:33Z",
-          "view_count": 5209973,
+          "view_count": 5464253,
           "url": "https://www.youtube.com/watch?v=12s3TIigzeI",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 471553
+          "view_difference": 254280
         },
         {
           "rank": 2,
@@ -34,12 +34,12 @@
           "channel": "BIGBANG - Topic",
           "thumbnail": "https://i.ytimg.com/vi/IQI2qaqHFlg/mqdefault.jpg",
           "published_at": "2026-11-20T05:02:15Z",
-          "view_count": 10888957,
+          "view_count": 10919655,
           "url": "https://www.youtube.com/watch?v=IQI2qaqHFlg",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 123962
+          "view_difference": 30698
         },
         {
           "rank": 3,
@@ -51,12 +51,12 @@
           "channel": "TAEYEON - Topic",
           "thumbnail": "https://i.ytimg.com/vi/PuJRiSCuOnI/mqdefault.jpg",
           "published_at": "2026-11-30T09:03:40Z",
-          "view_count": 934708,
+          "view_count": 944387,
           "url": "https://www.youtube.com/watch?v=PuJRiSCuOnI",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 46978
+          "view_difference": 9679
         },
         {
           "rank": 4,
@@ -68,12 +68,12 @@
           "channel": "TAEYEON - Topic",
           "thumbnail": "https://i.ytimg.com/vi/-ov83ClxtSI/mqdefault.jpg",
           "published_at": "2026-11-30T09:03:35Z",
-          "view_count": 949044,
+          "view_count": 959478,
           "url": "https://www.youtube.com/watch?v=-ov83ClxtSI",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 45819
+          "view_difference": 10434
         },
         {
           "rank": 5,
@@ -85,12 +85,12 @@
           "channel": "AKMU - Topic",
           "thumbnail": "https://i.ytimg.com/vi/rhpcH2IwNYg/mqdefault.jpg",
           "published_at": "2026-12-01T09:02:11Z",
-          "view_count": 656881,
+          "view_count": 662963,
           "url": "https://www.youtube.com/watch?v=rhpcH2IwNYg",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 37781
+          "view_difference": 6082
         },
         {
           "rank": 6,
@@ -102,12 +102,12 @@
           "channel": "D.O. - Topic",
           "thumbnail": "https://i.ytimg.com/vi/djeymlHkHEo/mqdefault.jpg",
           "published_at": "2026-12-01T09:00:29Z",
-          "view_count": 696555,
+          "view_count": 706851,
           "url": "https://www.youtube.com/watch?v=djeymlHkHEo",
-          "rank_status": "UP",
-          "rank_difference": 1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 35924
+          "view_difference": 10296
         },
         {
           "rank": 7,
@@ -119,12 +119,12 @@
           "channel": "PATEKO - Topic",
           "thumbnail": "https://i.ytimg.com/vi/z_yOtIX4Atw/mqdefault.jpg",
           "published_at": "2026-11-29T09:00:14Z",
-          "view_count": 662900,
+          "view_count": 666283,
           "url": "https://www.youtube.com/watch?v=z_yOtIX4Atw",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 16086
+          "view_difference": 3383
         },
         {
           "rank": 8,
@@ -136,33 +136,16 @@
           "channel": "CODE KUNST - Topic",
           "thumbnail": "https://i.ytimg.com/vi/fKUKduhTP9I/mqdefault.jpg",
           "published_at": "2026-12-03T09:05:30Z",
-          "view_count": 502848,
+          "view_count": 524264,
           "url": "https://www.youtube.com/watch?v=fKUKduhTP9I",
-          "rank_status": "UP",
-          "rank_difference": 4,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 71795
+          "view_difference": 21416
         },
         {
           "rank": 9,
           "original_rank": 9,
-          "source_type": "chart",
-          "video_id": "2zg2_mUQjEM",
-          "title": "When You Miss Me",
-          "artist": "PATEKO - Topic",
-          "channel": "PATEKO - Topic",
-          "thumbnail": "https://i.ytimg.com/vi/2zg2_mUQjEM/mqdefault.jpg",
-          "published_at": "2026-11-30T15:00:24Z",
-          "view_count": 261807,
-          "url": "https://www.youtube.com/watch?v=2zg2_mUQjEM",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
-          "view_status": "UP",
-          "view_difference": 31817
-        },
-        {
-          "rank": 10,
-          "original_rank": 10,
           "source_type": "chart",
           "video_id": "RsbwaXJJssQ",
           "title": "Kaylee (Feat. DIMO REX)",
@@ -170,33 +153,33 @@
           "channel": "CODE KUNST - Topic",
           "thumbnail": "https://i.ytimg.com/vi/RsbwaXJJssQ/mqdefault.jpg",
           "published_at": "2026-12-03T09:04:52Z",
-          "view_count": 381703,
+          "view_count": 397294,
           "url": "https://www.youtube.com/watch?v=RsbwaXJJssQ",
-          "rank_status": "NEW",
-          "rank_difference": null,
-          "view_status": "NEW",
-          "view_difference": null
+          "rank_status": "UP",
+          "rank_difference": 1,
+          "view_status": "UP",
+          "view_difference": 15591
+        },
+        {
+          "rank": 10,
+          "original_rank": 10,
+          "source_type": "chart",
+          "video_id": "2zg2_mUQjEM",
+          "title": "When You Miss Me",
+          "artist": "PATEKO - Topic",
+          "channel": "PATEKO - Topic",
+          "thumbnail": "https://i.ytimg.com/vi/2zg2_mUQjEM/mqdefault.jpg",
+          "published_at": "2026-11-30T15:00:24Z",
+          "view_count": 267544,
+          "url": "https://www.youtube.com/watch?v=2zg2_mUQjEM",
+          "rank_status": "DOWN",
+          "rank_difference": -1,
+          "view_status": "UP",
+          "view_difference": 5737
         },
         {
           "rank": 11,
           "original_rank": 11,
-          "source_type": "chart",
-          "video_id": "CmcQx1_oR7M",
-          "title": "Only Lover",
-          "artist": "TAEYEON - Topic",
-          "channel": "TAEYEON - Topic",
-          "thumbnail": "https://i.ytimg.com/vi/CmcQx1_oR7M/mqdefault.jpg",
-          "published_at": "2026-11-30T09:03:33Z",
-          "view_count": 652231,
-          "url": "https://www.youtube.com/watch?v=CmcQx1_oR7M",
-          "rank_status": "DOWN",
-          "rank_difference": -2,
-          "view_status": "UP",
-          "view_difference": 26338
-        },
-        {
-          "rank": 12,
-          "original_rank": 12,
           "source_type": "chart",
           "video_id": "SPM2UAV72EM",
           "title": "To. Tukutz",
@@ -204,12 +187,29 @@
           "channel": "DJ TUKUTZ - Topic",
           "thumbnail": "https://i.ytimg.com/vi/SPM2UAV72EM/mqdefault.jpg",
           "published_at": "2026-11-30T03:03:01Z",
-          "view_count": 636420,
+          "view_count": 640608,
           "url": "https://www.youtube.com/watch?v=SPM2UAV72EM",
+          "rank_status": "UP",
+          "rank_difference": 1,
+          "view_status": "UP",
+          "view_difference": 4188
+        },
+        {
+          "rank": 12,
+          "original_rank": 12,
+          "source_type": "chart",
+          "video_id": "CmcQx1_oR7M",
+          "title": "Only Lover",
+          "artist": "TAEYEON - Topic",
+          "channel": "TAEYEON - Topic",
+          "thumbnail": "https://i.ytimg.com/vi/CmcQx1_oR7M/mqdefault.jpg",
+          "published_at": "2026-11-30T09:03:33Z",
+          "view_count": 657783,
+          "url": "https://www.youtube.com/watch?v=CmcQx1_oR7M",
           "rank_status": "DOWN",
           "rank_difference": -1,
           "view_status": "UP",
-          "view_difference": 30996
+          "view_difference": 5552
         },
         {
           "rank": 13,
@@ -221,12 +221,12 @@
           "channel": "gitae - Topic",
           "thumbnail": "https://i.ytimg.com/vi/SGunf5z9czI/mqdefault.jpg",
           "published_at": "2026-11-29T09:03:10Z",
-          "view_count": 503238,
+          "view_count": 507772,
           "url": "https://www.youtube.com/watch?v=SGunf5z9czI",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 25081
+          "view_difference": 4534
         },
         {
           "rank": 14,
@@ -238,12 +238,12 @@
           "channel": "Hajin - Topic",
           "thumbnail": "https://i.ytimg.com/vi/PhosUTeQREA/mqdefault.jpg",
           "published_at": "2026-11-23T09:02:06Z",
-          "view_count": 643301,
+          "view_count": 649368,
           "url": "https://www.youtube.com/watch?v=PhosUTeQREA",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 28475
+          "view_difference": 6067
         },
         {
           "rank": 15,
@@ -255,12 +255,12 @@
           "channel": "PLAVE - Topic",
           "thumbnail": "https://i.ytimg.com/vi/zQhJGoSvyAg/mqdefault.jpg",
           "published_at": "2026-11-30T03:04:53Z",
-          "view_count": 614891,
+          "view_count": 621213,
           "url": "https://www.youtube.com/watch?v=zQhJGoSvyAg",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 23455
+          "view_difference": 6322
         },
         {
           "rank": 16,
@@ -272,12 +272,12 @@
           "channel": "LEE CHANGSUB - Topic",
           "thumbnail": "https://i.ytimg.com/vi/aXV0lWLBCu0/mqdefault.jpg",
           "published_at": "2026-12-01T09:04:02Z",
-          "view_count": 255181,
+          "view_count": 259670,
           "url": "https://www.youtube.com/watch?v=aXV0lWLBCu0",
-          "rank_status": "UP",
-          "rank_difference": 1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 16081
+          "view_difference": 4489
         },
         {
           "rank": 17,
@@ -289,33 +289,16 @@
           "channel": "SOMEDAY - Topic",
           "thumbnail": "https://i.ytimg.com/vi/LOLXD85SThc/mqdefault.jpg",
           "published_at": "2026-11-17T09:04:44Z",
-          "view_count": 2430105,
+          "view_count": 2435527,
           "url": "https://www.youtube.com/watch?v=LOLXD85SThc",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 33669
+          "view_difference": 5422
         },
         {
           "rank": 18,
           "original_rank": 18,
-          "source_type": "chart",
-          "video_id": "6POlUfjBIB4",
-          "title": "Sakuranbo",
-          "artist": "YENA - Topic",
-          "channel": "YENA - Topic",
-          "thumbnail": "https://i.ytimg.com/vi/6POlUfjBIB4/mqdefault.jpg",
-          "published_at": "2026-11-17T09:01:35Z",
-          "view_count": 3939542,
-          "url": "https://www.youtube.com/watch?v=6POlUfjBIB4",
-          "rank_status": "SAME",
-          "rank_difference": 0,
-          "view_status": "UP",
-          "view_difference": 71373
-        },
-        {
-          "rank": 19,
-          "original_rank": 19,
           "source_type": "chart",
           "video_id": "1KH0WvbAufg",
           "title": "One Small Day",
@@ -323,12 +306,29 @@
           "channel": "PATEKO - Topic",
           "thumbnail": "https://i.ytimg.com/vi/1KH0WvbAufg/mqdefault.jpg",
           "published_at": "2026-11-30T15:00:27Z",
-          "view_count": 140266,
+          "view_count": 143744,
           "url": "https://www.youtube.com/watch?v=1KH0WvbAufg",
           "rank_status": "UP",
           "rank_difference": 1,
           "view_status": "UP",
-          "view_difference": 20209
+          "view_difference": 3478
+        },
+        {
+          "rank": 19,
+          "original_rank": 19,
+          "source_type": "chart",
+          "video_id": "6POlUfjBIB4",
+          "title": "Sakuranbo",
+          "artist": "YENA - Topic",
+          "channel": "YENA - Topic",
+          "thumbnail": "https://i.ytimg.com/vi/6POlUfjBIB4/mqdefault.jpg",
+          "published_at": "2026-11-17T09:01:35Z",
+          "view_count": 3951630,
+          "url": "https://www.youtube.com/watch?v=6POlUfjBIB4",
+          "rank_status": "DOWN",
+          "rank_difference": -1,
+          "view_status": "UP",
+          "view_difference": 12088
         },
         {
           "rank": 20,
@@ -340,12 +340,12 @@
           "channel": "Yeoro - Topic",
           "thumbnail": "https://i.ytimg.com/vi/mmls-x8fVRs/mqdefault.jpg",
           "published_at": "2026-12-03T03:04:00Z",
-          "view_count": 284867,
+          "view_count": 297450,
           "url": "https://www.youtube.com/watch?v=mmls-x8fVRs",
-          "rank_status": "UP",
-          "rank_difference": 1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 49671
+          "view_difference": 12583
         },
         {
           "rank": 21,
@@ -357,12 +357,12 @@
           "channel": "ASH ISLAND - Topic",
           "thumbnail": "https://i.ytimg.com/vi/XL94EDMvGEI/mqdefault.jpg",
           "published_at": "2026-11-27T09:00:35Z",
-          "view_count": 417076,
+          "view_count": 418493,
           "url": "https://www.youtube.com/watch?v=XL94EDMvGEI",
-          "rank_status": "DOWN",
-          "rank_difference": -2,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 7518
+          "view_difference": 1417
         },
         {
           "rank": 22,
@@ -374,12 +374,12 @@
           "channel": "Roy Kim - Topic",
           "thumbnail": "https://i.ytimg.com/vi/eZ_slVaJ9lo/mqdefault.jpg",
           "published_at": "2026-11-22T09:00:29Z",
-          "view_count": 946655,
+          "view_count": 951091,
           "url": "https://www.youtube.com/watch?v=eZ_slVaJ9lo",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 19938
+          "view_difference": 4436
         },
         {
           "rank": 23,
@@ -391,33 +391,16 @@
           "channel": "Hanhae - Topic",
           "thumbnail": "https://i.ytimg.com/vi/1EoSuiE3cJE/mqdefault.jpg",
           "published_at": "2026-11-23T09:00:11Z",
-          "view_count": 1224507,
+          "view_count": 1226118,
           "url": "https://www.youtube.com/watch?v=1EoSuiE3cJE",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 11067
+          "view_difference": 1611
         },
         {
           "rank": 24,
           "original_rank": 24,
-          "source_type": "chart",
-          "video_id": "43q6YrF4IOg",
-          "title": "KISS N TELL (English Version)",
-          "artist": "aespa - Topic",
-          "channel": "aespa - Topic",
-          "thumbnail": "https://i.ytimg.com/vi/43q6YrF4IOg/mqdefault.jpg",
-          "published_at": "2026-11-27T05:03:21Z",
-          "view_count": 871576,
-          "url": "https://www.youtube.com/watch?v=43q6YrF4IOg",
-          "rank_status": "SAME",
-          "rank_difference": 0,
-          "view_status": "UP",
-          "view_difference": 21552
-        },
-        {
-          "rank": 25,
-          "original_rank": 25,
           "source_type": "chart",
           "video_id": "c12fD7gMMHg",
           "title": "IWALY (Remain in Love)",
@@ -425,33 +408,16 @@
           "channel": "izna - Topic",
           "thumbnail": "https://i.ytimg.com/vi/c12fD7gMMHg/mqdefault.jpg",
           "published_at": "2026-11-25T09:03:11Z",
-          "view_count": 724231,
+          "view_count": 729255,
           "url": "https://www.youtube.com/watch?v=c12fD7gMMHg",
           "rank_status": "UP",
           "rank_difference": 1,
           "view_status": "UP",
-          "view_difference": 19822
+          "view_difference": 5024
         },
         {
-          "rank": 26,
-          "original_rank": 26,
-          "source_type": "chart",
-          "video_id": "apsZ4ukW_mg",
-          "title": "Yeah, You Were Right",
-          "artist": "DOKO - Topic",
-          "channel": "DOKO - Topic",
-          "thumbnail": "https://i.ytimg.com/vi/apsZ4ukW_mg/mqdefault.jpg",
-          "published_at": "2026-11-21T09:03:56Z",
-          "view_count": 511738,
-          "url": "https://www.youtube.com/watch?v=apsZ4ukW_mg",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
-          "view_status": "UP",
-          "view_difference": 7465
-        },
-        {
-          "rank": 27,
-          "original_rank": 27,
+          "rank": 25,
+          "original_rank": 25,
           "source_type": "chart",
           "video_id": "XDZgfLuslXI",
           "title": "I Tried to Unlove You",
@@ -459,12 +425,46 @@
           "channel": "DOKO - Topic",
           "thumbnail": "https://i.ytimg.com/vi/XDZgfLuslXI/mqdefault.jpg",
           "published_at": "2026-11-30T09:02:46Z",
-          "view_count": 179183,
+          "view_count": 182758,
           "url": "https://www.youtube.com/watch?v=XDZgfLuslXI",
-          "rank_status": "NEW",
-          "rank_difference": null,
-          "view_status": "NEW",
-          "view_difference": null
+          "rank_status": "UP",
+          "rank_difference": 2,
+          "view_status": "UP",
+          "view_difference": 3575
+        },
+        {
+          "rank": 26,
+          "original_rank": 26,
+          "source_type": "chart",
+          "video_id": "43q6YrF4IOg",
+          "title": "KISS N TELL (English Version)",
+          "artist": "aespa - Topic",
+          "channel": "aespa - Topic",
+          "thumbnail": "https://i.ytimg.com/vi/43q6YrF4IOg/mqdefault.jpg",
+          "published_at": "2026-11-27T05:03:21Z",
+          "view_count": 879135,
+          "url": "https://www.youtube.com/watch?v=43q6YrF4IOg",
+          "rank_status": "DOWN",
+          "rank_difference": -2,
+          "view_status": "UP",
+          "view_difference": 7559
+        },
+        {
+          "rank": 27,
+          "original_rank": 27,
+          "source_type": "chart",
+          "video_id": "apsZ4ukW_mg",
+          "title": "Yeah, You Were Right",
+          "artist": "DOKO - Topic",
+          "channel": "DOKO - Topic",
+          "thumbnail": "https://i.ytimg.com/vi/apsZ4ukW_mg/mqdefault.jpg",
+          "published_at": "2026-11-21T09:03:56Z",
+          "view_count": 513525,
+          "url": "https://www.youtube.com/watch?v=apsZ4ukW_mg",
+          "rank_status": "DOWN",
+          "rank_difference": -1,
+          "view_status": "UP",
+          "view_difference": 1787
         },
         {
           "rank": 28,
@@ -476,12 +476,12 @@
           "channel": "Lim Ga Young - Topic",
           "thumbnail": "https://i.ytimg.com/vi/UE4MerlPymY/mqdefault.jpg",
           "published_at": "2026-11-28T09:04:51Z",
-          "view_count": 742394,
+          "view_count": 744332,
           "url": "https://www.youtube.com/watch?v=UE4MerlPymY",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 9193
+          "view_difference": 1938
         },
         {
           "rank": 29,
@@ -493,12 +493,12 @@
           "channel": "MEOMURU - Topic",
           "thumbnail": "https://i.ytimg.com/vi/Dp2xVG6YHf0/mqdefault.jpg",
           "published_at": "2026-11-26T03:00:07Z",
-          "view_count": 578720,
+          "view_count": 580820,
           "url": "https://www.youtube.com/watch?v=Dp2xVG6YHf0",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 11502
+          "view_difference": 2100
         },
         {
           "rank": 30,
@@ -510,15 +510,15 @@
           "channel": "Monday Kiz - Topic",
           "thumbnail": "https://i.ytimg.com/vi/WSWdh_d5vRo/mqdefault.jpg",
           "published_at": "2026-11-29T09:00:28Z",
-          "view_count": 184371,
+          "view_count": 186241,
           "url": "https://www.youtube.com/watch?v=WSWdh_d5vRo",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 9243
+          "view_difference": 1870
         }
       ],
-      "updated_at": "2026-12-05T18:17:16+00:00"
+      "updated_at": "2026-12-06T00:22:40+00:00"
     },
     "japan": {
       "country": "japan",
@@ -535,12 +535,12 @@
           "channel": "SixTONES",
           "thumbnail": "https://i.ytimg.com/vi/NWj18SzBAPI/mqdefault.jpg",
           "published_at": "2026-11-29T09:00:07Z",
-          "view_count": 11304750,
+          "view_count": 11389576,
           "url": "https://www.youtube.com/watch?v=NWj18SzBAPI",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 336868
+          "view_difference": 84826
         },
         {
           "rank": 2,
@@ -552,12 +552,12 @@
           "channel": "OFFICIAL HIGE DANDISM - Topic",
           "thumbnail": "https://i.ytimg.com/vi/z-eMSH7Jaek/mqdefault.jpg",
           "published_at": "2026-11-30T15:00:23Z",
-          "view_count": 1051255,
+          "view_count": 1065410,
           "url": "https://www.youtube.com/watch?v=z-eMSH7Jaek",
-          "rank_status": "UP",
-          "rank_difference": 2,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 65257
+          "view_difference": 14155
         },
         {
           "rank": 3,
@@ -569,12 +569,12 @@
           "channel": "timelesz [タイムレス]",
           "thumbnail": "https://i.ytimg.com/vi/1THMm8vHYPM/mqdefault.jpg",
           "published_at": "2026-11-25T11:00:08Z",
-          "view_count": 5487034,
+          "view_count": 5516921,
           "url": "https://www.youtube.com/watch?v=1THMm8vHYPM",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 123262
+          "view_difference": 29887
         },
         {
           "rank": 4,
@@ -586,12 +586,12 @@
           "channel": "ジュニアCHANNEL",
           "thumbnail": "https://i.ytimg.com/vi/q_lNkzv0eA4/mqdefault.jpg",
           "published_at": "2026-11-27T09:00:37Z",
-          "view_count": 1120713,
+          "view_count": 1122410,
           "url": "https://www.youtube.com/watch?v=q_lNkzv0eA4",
-          "rank_status": "DOWN",
-          "rank_difference": -2,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 9462
+          "view_difference": 1697
         },
         {
           "rank": 5,
@@ -603,12 +603,12 @@
           "channel": "Ayumu Imazu - Topic",
           "thumbnail": "https://i.ytimg.com/vi/YK7MEcvpHnA/mqdefault.jpg",
           "published_at": "2026-12-03T10:00:17Z",
-          "view_count": 427669,
+          "view_count": 440028,
           "url": "https://www.youtube.com/watch?v=YK7MEcvpHnA",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 64170
+          "view_difference": 12359
         },
         {
           "rank": 6,
@@ -620,12 +620,12 @@
           "channel": "BE:FIRST Official",
           "thumbnail": "https://i.ytimg.com/vi/_Rz0ShPAyhE/mqdefault.jpg",
           "published_at": "2026-11-29T15:00:11Z",
-          "view_count": 1204929,
+          "view_count": 1213207,
           "url": "https://www.youtube.com/watch?v=_Rz0ShPAyhE",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 49610
+          "view_difference": 8278
         },
         {
           "rank": 7,
@@ -637,12 +637,12 @@
           "channel": "HANA official",
           "thumbnail": "https://i.ytimg.com/vi/1zK8m3hPjjQ/mqdefault.jpg",
           "published_at": "2026-11-30T12:00:29Z",
-          "view_count": 1276179,
+          "view_count": 1284361,
           "url": "https://www.youtube.com/watch?v=1zK8m3hPjjQ",
-          "rank_status": "UP",
-          "rank_difference": 1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 71182
+          "view_difference": 8182
         },
         {
           "rank": 8,
@@ -654,12 +654,12 @@
           "channel": "THE FIRST TAKE",
           "thumbnail": "https://i.ytimg.com/vi/f9LbbxIJPLo/mqdefault.jpg",
           "published_at": "2026-11-27T13:00:07Z",
-          "view_count": 6169669,
+          "view_count": 6181783,
           "url": "https://www.youtube.com/watch?v=f9LbbxIJPLo",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 89474
+          "view_difference": 12114
         },
         {
           "rank": 9,
@@ -671,12 +671,12 @@
           "channel": "ONE N' ONLY TV",
           "thumbnail": "https://i.ytimg.com/vi/dKfRwHimEmo/mqdefault.jpg",
           "published_at": "2026-12-02T03:00:07Z",
-          "view_count": 1153238,
+          "view_count": 1172438,
           "url": "https://www.youtube.com/watch?v=dKfRwHimEmo",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 104676
+          "view_difference": 19200
         },
         {
           "rank": 10,
@@ -688,12 +688,12 @@
           "channel": "KAWAII LAB.",
           "thumbnail": "https://i.ytimg.com/vi/cehi0vYK9hQ/mqdefault.jpg",
           "published_at": "2026-12-02T12:00:09Z",
-          "view_count": 568015,
+          "view_count": 582304,
           "url": "https://www.youtube.com/watch?v=cehi0vYK9hQ",
-          "rank_status": "UP",
-          "rank_difference": 1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 68821
+          "view_difference": 14289
         },
         {
           "rank": 11,
@@ -705,12 +705,12 @@
           "channel": "JYP Entertainment",
           "thumbnail": "https://i.ytimg.com/vi/AE8HrVUTqaU/mqdefault.jpg",
           "published_at": "2026-12-01T15:00:12Z",
-          "view_count": 8346080,
+          "view_count": 8465436,
           "url": "https://www.youtube.com/watch?v=AE8HrVUTqaU",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 518631
+          "view_difference": 119356
         },
         {
           "rank": 12,
@@ -722,33 +722,16 @@
           "channel": "Meychan",
           "thumbnail": "https://i.ytimg.com/vi/MXjqt0XBw9s/mqdefault.jpg",
           "published_at": "2026-11-30T10:00:13Z",
-          "view_count": 976091,
+          "view_count": 992421,
           "url": "https://www.youtube.com/watch?v=MXjqt0XBw9s",
-          "rank_status": "UP",
-          "rank_difference": 1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 69503
+          "view_difference": 16330
         },
         {
           "rank": 13,
           "original_rank": 13,
-          "source_type": "chart",
-          "video_id": "Wc1XvAvyl0U",
-          "title": "One Day feat. VIGORMAN / 舐達麻 (Beat by Uyama Hiroto)",
-          "artist": "APHRODITE GANG",
-          "channel": "APHRODITE GANG",
-          "thumbnail": "https://i.ytimg.com/vi/Wc1XvAvyl0U/mqdefault.jpg",
-          "published_at": "2026-11-26T03:00:41Z",
-          "view_count": 1724413,
-          "url": "https://www.youtube.com/watch?v=Wc1XvAvyl0U",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
-          "view_status": "UP",
-          "view_difference": 29017
-        },
-        {
-          "rank": 14,
-          "original_rank": 14,
           "source_type": "chart",
           "video_id": "K52lKbQymHg",
           "title": "YOASOBI「KILLA」Official Music Video",
@@ -756,12 +739,29 @@
           "channel": "YOASOBI",
           "thumbnail": "https://i.ytimg.com/vi/K52lKbQymHg/mqdefault.jpg",
           "published_at": "2026-11-28T12:00:09Z",
-          "view_count": 3101543,
+          "view_count": 3133157,
           "url": "https://www.youtube.com/watch?v=K52lKbQymHg",
-          "rank_status": "SAME",
-          "rank_difference": 0,
+          "rank_status": "UP",
+          "rank_difference": 1,
           "view_status": "UP",
-          "view_difference": 125257
+          "view_difference": 31614
+        },
+        {
+          "rank": 14,
+          "original_rank": 14,
+          "source_type": "chart",
+          "video_id": "Wc1XvAvyl0U",
+          "title": "One Day feat. VIGORMAN / 舐達麻 (Beat by Uyama Hiroto)",
+          "artist": "APHRODITE GANG",
+          "channel": "APHRODITE GANG",
+          "thumbnail": "https://i.ytimg.com/vi/Wc1XvAvyl0U/mqdefault.jpg",
+          "published_at": "2026-11-26T03:00:41Z",
+          "view_count": 1730088,
+          "url": "https://www.youtube.com/watch?v=Wc1XvAvyl0U",
+          "rank_status": "DOWN",
+          "rank_difference": -1,
+          "view_status": "UP",
+          "view_difference": 5675
         },
         {
           "rank": 15,
@@ -773,12 +773,12 @@
           "channel": "優里ちゃんねる【公式】",
           "thumbnail": "https://i.ytimg.com/vi/K1Y5YLdt6n0/mqdefault.jpg",
           "published_at": "2026-12-01T10:00:10Z",
-          "view_count": 1147166,
+          "view_count": 1159229,
           "url": "https://www.youtube.com/watch?v=K1Y5YLdt6n0",
-          "rank_status": "UP",
-          "rank_difference": 1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 89634
+          "view_difference": 12063
         },
         {
           "rank": 16,
@@ -790,12 +790,12 @@
           "channel": "Mrs. GREEN APPLE",
           "thumbnail": "https://i.ytimg.com/vi/Rmskp6rQxF8/mqdefault.jpg",
           "published_at": "2026-11-23T11:00:07Z",
-          "view_count": 11448993,
+          "view_count": 11533385,
           "url": "https://www.youtube.com/watch?v=Rmskp6rQxF8",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 242200
+          "view_difference": 84392
         },
         {
           "rank": 17,
@@ -807,33 +807,16 @@
           "channel": "MAZZEL",
           "thumbnail": "https://i.ytimg.com/vi/EnZ0SJOzqS8/mqdefault.jpg",
           "published_at": "2026-11-28T09:00:07Z",
-          "view_count": 711740,
+          "view_count": 715052,
           "url": "https://www.youtube.com/watch?v=EnZ0SJOzqS8",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 22119
+          "view_difference": 3312
         },
         {
           "rank": 18,
           "original_rank": 18,
-          "source_type": "chart",
-          "video_id": "BhxGLC6o5Lc",
-          "title": "なにわ男子 - 僕がカワイくて君がカワイくて [Official Music Video]",
-          "artist": "なにわ男子",
-          "channel": "なにわ男子",
-          "thumbnail": "https://i.ytimg.com/vi/BhxGLC6o5Lc/mqdefault.jpg",
-          "published_at": "2026-11-22T12:00:11Z",
-          "view_count": 3117826,
-          "url": "https://www.youtube.com/watch?v=BhxGLC6o5Lc",
-          "rank_status": "SAME",
-          "rank_difference": 0,
-          "view_status": "UP",
-          "view_difference": 70415
-        },
-        {
-          "rank": 19,
-          "original_rank": 19,
           "source_type": "chart",
           "video_id": "12s3TIigzeI",
           "title": "Love is Blind (Feat. Jung Kook of BTS)",
@@ -841,12 +824,29 @@
           "channel": "CODE KUNST - Topic",
           "thumbnail": "https://i.ytimg.com/vi/12s3TIigzeI/mqdefault.jpg",
           "published_at": "2026-12-03T09:02:33Z",
-          "view_count": 5209973,
+          "view_count": 5464253,
           "url": "https://www.youtube.com/watch?v=12s3TIigzeI",
           "rank_status": "UP",
           "rank_difference": 1,
           "view_status": "UP",
-          "view_difference": 471553
+          "view_difference": 254280
+        },
+        {
+          "rank": 19,
+          "original_rank": 19,
+          "source_type": "chart",
+          "video_id": "BhxGLC6o5Lc",
+          "title": "なにわ男子 - 僕がカワイくて君がカワイくて [Official Music Video]",
+          "artist": "なにわ男子",
+          "channel": "なにわ男子",
+          "thumbnail": "https://i.ytimg.com/vi/BhxGLC6o5Lc/mqdefault.jpg",
+          "published_at": "2026-11-22T12:00:11Z",
+          "view_count": 3130473,
+          "url": "https://www.youtube.com/watch?v=BhxGLC6o5Lc",
+          "rank_status": "DOWN",
+          "rank_difference": -1,
+          "view_status": "UP",
+          "view_difference": 12647
         },
         {
           "rank": 20,
@@ -858,12 +858,12 @@
           "channel": "THE FIRST TAKE",
           "thumbnail": "https://i.ytimg.com/vi/3gyhMwl1b38/mqdefault.jpg",
           "published_at": "2026-12-02T13:00:10Z",
-          "view_count": 1184751,
+          "view_count": 1199384,
           "url": "https://www.youtube.com/watch?v=3gyhMwl1b38",
-          "rank_status": "UP",
-          "rank_difference": 2,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 127052
+          "view_difference": 14633
         },
         {
           "rank": 21,
@@ -875,12 +875,12 @@
           "channel": "Aぇ! group",
           "thumbnail": "https://i.ytimg.com/vi/h1UaM_d-a6E/mqdefault.jpg",
           "published_at": "2026-11-26T13:00:10Z",
-          "view_count": 865486,
+          "view_count": 868474,
           "url": "https://www.youtube.com/watch?v=h1UaM_d-a6E",
-          "rank_status": "DOWN",
-          "rank_difference": -2,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 17756
+          "view_difference": 2988
         },
         {
           "rank": 22,
@@ -892,12 +892,12 @@
           "channel": "ONE OK ROCK",
           "thumbnail": "https://i.ytimg.com/vi/LppbWNVq2JU/mqdefault.jpg",
           "published_at": "2026-12-01T11:00:08Z",
-          "view_count": 1103748,
+          "view_count": 1118693,
           "url": "https://www.youtube.com/watch?v=LppbWNVq2JU",
-          "rank_status": "UP",
-          "rank_difference": 1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 56866
+          "view_difference": 14945
         },
         {
           "rank": 23,
@@ -909,12 +909,12 @@
           "channel": "BIGBANG",
           "thumbnail": "https://i.ytimg.com/vi/4EFxXjiWDOM/mqdefault.jpg",
           "published_at": "2026-11-25T09:00:03Z",
-          "view_count": 8624983,
+          "view_count": 8678606,
           "url": "https://www.youtube.com/watch?v=4EFxXjiWDOM",
-          "rank_status": "DOWN",
-          "rank_difference": -2,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 174135
+          "view_difference": 53623
         },
         {
           "rank": 24,
@@ -926,12 +926,12 @@
           "channel": "京本大我 from ART-PUT",
           "thumbnail": "https://i.ytimg.com/vi/q8WFndQ3F40/mqdefault.jpg",
           "published_at": "2026-12-03T12:00:09Z",
-          "view_count": 597064,
+          "view_count": 625816,
           "url": "https://www.youtube.com/watch?v=q8WFndQ3F40",
-          "rank_status": "UP",
-          "rank_difference": 3,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 116137
+          "view_difference": 28752
         },
         {
           "rank": 25,
@@ -943,12 +943,12 @@
           "channel": "乃木坂46 OFFICIAL YouTube CHANNEL",
           "thumbnail": "https://i.ytimg.com/vi/CVhUm-YzXV4/mqdefault.jpg",
           "published_at": "2026-12-01T12:30:02Z",
-          "view_count": 648057,
+          "view_count": 656059,
           "url": "https://www.youtube.com/watch?v=CVhUm-YzXV4",
-          "rank_status": "UP",
-          "rank_difference": 1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 32291
+          "view_difference": 8002
         },
         {
           "rank": 26,
@@ -960,33 +960,16 @@
           "channel": "RUNE999",
           "thumbnail": "https://i.ytimg.com/vi/YLBwc2McPSU/mqdefault.jpg",
           "published_at": "2026-11-27T12:02:02Z",
-          "view_count": 2780403,
+          "view_count": 2788221,
           "url": "https://www.youtube.com/watch?v=YLBwc2McPSU",
-          "rank_status": "DOWN",
-          "rank_difference": -2,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 51223
+          "view_difference": 7818
         },
         {
           "rank": 27,
           "original_rank": 27,
-          "source_type": "chart",
-          "video_id": "vNpbvIU1kWg",
-          "title": "Stray Kids 『SUIATSU』 Music Video",
-          "artist": "Stray Kids Japan Official YouTube",
-          "channel": "Stray Kids Japan Official YouTube",
-          "thumbnail": "https://i.ytimg.com/vi/vNpbvIU1kWg/mqdefault.jpg",
-          "published_at": "2026-11-24T15:01:29Z",
-          "view_count": 8611714,
-          "url": "https://www.youtube.com/watch?v=vNpbvIU1kWg",
-          "rank_status": "DOWN",
-          "rank_difference": -2,
-          "view_status": "UP",
-          "view_difference": 161822
-        },
-        {
-          "rank": 28,
-          "original_rank": 28,
           "source_type": "chart",
           "video_id": "5goR0LozZvY",
           "title": "Aiuta",
@@ -994,33 +977,33 @@
           "channel": "GRe4N BOYZ - Topic",
           "thumbnail": "https://i.ytimg.com/vi/5goR0LozZvY/mqdefault.jpg",
           "published_at": "2026-12-03T10:00:25Z",
-          "view_count": 99986,
+          "view_count": 102370,
           "url": "https://www.youtube.com/watch?v=5goR0LozZvY",
-          "rank_status": "SAME",
-          "rank_difference": 0,
+          "rank_status": "UP",
+          "rank_difference": 1,
           "view_status": "UP",
-          "view_difference": 12895
+          "view_difference": 2384
+        },
+        {
+          "rank": 28,
+          "original_rank": 28,
+          "source_type": "chart",
+          "video_id": "vNpbvIU1kWg",
+          "title": "Stray Kids 『SUIATSU』 Music Video",
+          "artist": "Stray Kids Japan Official YouTube",
+          "channel": "Stray Kids Japan Official YouTube",
+          "thumbnail": "https://i.ytimg.com/vi/vNpbvIU1kWg/mqdefault.jpg",
+          "published_at": "2026-11-24T15:01:29Z",
+          "view_count": 8764340,
+          "url": "https://www.youtube.com/watch?v=vNpbvIU1kWg",
+          "rank_status": "DOWN",
+          "rank_difference": -1,
+          "view_status": "UP",
+          "view_difference": 152626
         },
         {
           "rank": 29,
           "original_rank": 29,
-          "source_type": "chart",
-          "video_id": "3txOEYUOI9c",
-          "title": "Lienel「愛のダバダ」Dance Practice",
-          "artist": "Lienel",
-          "channel": "Lienel",
-          "thumbnail": "https://i.ytimg.com/vi/3txOEYUOI9c/mqdefault.jpg",
-          "published_at": "2026-11-30T13:01:57Z",
-          "view_count": 365618,
-          "url": "https://www.youtube.com/watch?v=3txOEYUOI9c",
-          "rank_status": "NEW",
-          "rank_difference": null,
-          "view_status": "NEW",
-          "view_difference": null
-        },
-        {
-          "rank": 30,
-          "original_rank": 30,
           "source_type": "chart",
           "video_id": "oaNkWwkmL6Y",
           "title": "Juice=Juice『華麗なるリベンジャー (Karei Naru Revenger)』(Room Tour 2026「5ROOMS -ROYAL SUITE-」)",
@@ -1028,15 +1011,32 @@
           "channel": "Juice=Juice",
           "thumbnail": "https://i.ytimg.com/vi/oaNkWwkmL6Y/mqdefault.jpg",
           "published_at": "2026-12-01T12:00:06Z",
-          "view_count": 383664,
+          "view_count": 387615,
           "url": "https://www.youtube.com/watch?v=oaNkWwkmL6Y",
-          "rank_status": "NEW",
-          "rank_difference": null,
-          "view_status": "NEW",
-          "view_difference": null
+          "rank_status": "UP",
+          "rank_difference": 1,
+          "view_status": "UP",
+          "view_difference": 3951
+        },
+        {
+          "rank": 30,
+          "original_rank": 30,
+          "source_type": "chart",
+          "video_id": "3txOEYUOI9c",
+          "title": "Lienel「愛のダバダ」Dance Practice",
+          "artist": "Lienel",
+          "channel": "Lienel",
+          "thumbnail": "https://i.ytimg.com/vi/3txOEYUOI9c/mqdefault.jpg",
+          "published_at": "2026-11-30T13:01:57Z",
+          "view_count": 368609,
+          "url": "https://www.youtube.com/watch?v=3txOEYUOI9c",
+          "rank_status": "DOWN",
+          "rank_difference": -1,
+          "view_status": "UP",
+          "view_difference": 2991
         }
       ],
-      "updated_at": "2026-12-05T18:17:16+00:00"
+      "updated_at": "2026-12-06T00:22:40+00:00"
     }
   }
 }
