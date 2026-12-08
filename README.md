@@ -1,6 +1,8 @@
 # Music Trend Watch
 
-YouTube Data API v3에서 한국과 일본의 음악 카테고리 인기 영상 차트를 수집해 K-POP/J-POP 상위 30개와 순위·조회수 변화를 보여줍니다.
+YouTube Data API v3에서 한국·일본·미국의 음악 카테고리 인기 영상 차트를 수집해 K-POP/J-POP/POP 상위 30개와 순위·조회수 변화를 보여줍니다.
+
+POP 차트는 YouTube API에 전 세계 통합 차트가 없어 미국(`regionCode=US`) 음악 차트를 글로벌 팝 기준으로 사용합니다. 데이터 키는 `global`, 순위 기록 구분은 `pop_v2`입니다.
 
 ## GitHub Pages 동적 차트 설정
 

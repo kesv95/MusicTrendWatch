@@ -1,16 +1,28 @@
 /* =========================================
    MUSIC TREND WATCH
-   K-POP / J-POP : country-wide music trends
+   K-POP / J-POP / POP : country-wide music trends
 ========================================= */
 
 // =========================================
 // 1. HTML 요소
 // =========================================
 
-const koreaList = document.getElementById("kpop-list");
-const japanList = document.getElementById("jpop-list");
-const koreaCount = document.getElementById("kpop-count");
-const japanCount = document.getElementById("jpop-count");
+// 차트 설정: 새 장르를 추가할 때는 여기에 한 줄만 더하면 된다.
+// country는 API/chart-data.json의 키, chart는 순위 기록 구분이다.
+const CHARTS = [
+    { country: "korea",  chart: "kpop", label: "K-POP", regionName: "한국", regionCode: "KR" },
+    // POP: YouTube API에 전 세계 통합 차트가 없어 미국 음악 차트를 기준으로 한다.
+    { country: "global", chart: "pop",  label: "POP",   regionName: "글로벌(미국)", regionCode: "US" },
+    { country: "japan",  chart: "jpop", label: "J-POP", regionName: "일본", regionCode: "JP" }
+].map(config => ({
+    ...config,
+    list: document.getElementById(`${config.chart}-list`),
+    count: document.getElementById(`${config.chart}-count`)
+})).filter(config => config.list && config.count);
+
+const CHART_BY_COUNTRY = Object.fromEntries(
+    CHARTS.map(config => [config.country, config])
+);
 const updateTime = document.getElementById("update-time");
 const refreshButton = document.getElementById("refresh-button");
 const briefingText = document.getElementById("briefing-text");
@@ -101,8 +113,9 @@ function formatViewChange(track) {
 
 // 이 프로젝트의 K-POP/J-POP은 아이돌 장르만 뜻하지 않는다.
 // 한국/일본을 대상으로 수집한 대중음악 후보 묶음이다.
+// POP은 미국 음악 차트를 기준으로 한 글로벌 팝 묶음이다.
 function getDisplayChart(track) {
-    return track.sourceCountry === "korea" ? "kpop" : "jpop";
+    return CHART_BY_COUNTRY[track.sourceCountry]?.chart || "kpop";
 }
 
 // =========================================
@@ -190,7 +203,8 @@ function createTrackCard(track) {
     const region = document.createElement("span");
     region.className = "region-label";
 
-    const countryLabel = track.sourceCountry === "korea" ? "KR" : "JP";
+    const countryLabel =
+        CHART_BY_COUNTRY[track.sourceCountry]?.regionCode || "--";
     if (track.source_type === "search") {
         region.textContent = `${countryLabel} SEARCH`;
     } else {
@@ -250,7 +264,12 @@ async function fetchCountry(country) {
 
         const chartData = await response.json();
         const result = chartData.countries?.[country];
-        if (!result) throw new Error("해당 국가의 차트 데이터가 없습니다.");
+        if (!result) {
+            const label = CHART_BY_COUNTRY[country]?.label || country;
+            throw new Error(
+                `${label} 차트 데이터가 아직 없습니다. GitHub Actions 다음 수집 후 표시됩니다.`
+            );
+        }
 
         return {
             tracks: (result.data || []).map(track => ({
@@ -452,112 +471,79 @@ async function refreshMusic() {
     const warnings = [];
 
     try {
-        // 한국과 일본 데이터를 병렬로 수집
-        const [koreaResult, japanResult] = await Promise.allSettled([
-            fetchCountry("korea"),
-            fetchCountry("japan")
-        ]);
+        // 모든 차트 데이터를 병렬로 수집
+        const settled = await Promise.allSettled(
+            CHARTS.map(config => fetchCountry(config.country))
+        );
 
-        let kpopTracks = [];
-        let jpopTracks = [];
-        let koreaSuccess = false;
-        let japanSuccess = false;
+        const states = CHARTS.map((config, index) => {
+            const outcome = settled[index];
+            const state = { config, outcome, success: false, tracks: [] };
 
-        if (koreaResult.status === "fulfilled") {
-            koreaSuccess = true;
-            const result = koreaResult.value;
+            if (outcome.status === "fulfilled") {
+                state.success = true;
+                const result = outcome.value;
 
-            // 국가별 대중음악 후보를 K-POP 차트에 통합
-            kpopTracks = mergeAndSortTracks(result.tracks);
+                // 국가별 대중음악 후보를 해당 차트 TOP 30으로 통합
+                state.tracks = mergeAndSortTracks(result.tracks);
 
-            if (result.warning) {
-                warnings.push(`${isStaticChartMode ? "한국 차트 수집" : "한국 검색"}: ${result.warning}`);
+                if (result.warning) {
+                    warnings.push(
+                        `${config.regionName} ${isStaticChartMode ? "차트 수집" : "검색"}: ${result.warning}`
+                    );
+                }
+            } else {
+                errors.push(`${config.regionName}: ${outcome.reason.message}`);
+                showCountryError(
+                    config.list, config.count, config.regionName,
+                    outcome.reason
+                );
             }
-        } else {
-            errors.push(`한국: ${koreaResult.reason.message}`);
-            showCountryError(
-                koreaList, koreaCount, "한국",
-                koreaResult.reason
+
+            return state;
+        });
+
+        // 순위 기록은 차트별로 독립 저장
+        if (!isStaticChartMode) {
+            await Promise.all(
+                states
+                    .filter(state => state.success)
+                    .map(state =>
+                        saveChartSnapshot(state.config.chart, state.tracks)
+                            .then(changes => {
+                                state.tracks = attachChanges(state.tracks, changes);
+                            })
+                            .catch(error => {
+                                console.error(`${state.config.label} 순위 기록 오류:`, error);
+                                warnings.push(`${state.config.label} 순위 기록: ${error.message}`);
+                            })
+                    )
             );
         }
 
-        if (japanResult.status === "fulfilled") {
-            japanSuccess = true;
-            const result = japanResult.value;
-
-            // 국가별 대중음악 후보를 J-POP 차트에 통합
-            jpopTracks = mergeAndSortTracks(result.tracks);
-
-            if (result.warning) {
-                warnings.push(`${isStaticChartMode ? "일본 차트 수집" : "일본 검색"}: ${result.warning}`);
-            }
-        } else {
-            errors.push(`일본: ${japanResult.reason.message}`);
-            showCountryError(
-                japanList, japanCount, "일본",
-                japanResult.reason
-            );
-        }
-
-        // 순위 기록은 국가별로 독립 저장
-        const snapshotTasks = [];
-
-        if (!isStaticChartMode && koreaSuccess) {
-            snapshotTasks.push(
-                saveChartSnapshot("kpop", kpopTracks)
-                    .then(changes => {
-                        kpopTracks = attachChanges(kpopTracks, changes);
-                    })
-                    .catch(error => {
-                        console.error("K-POP 순위 기록 오류:", error);
-                        warnings.push(`K-POP 순위 기록: ${error.message}`);
-                    })
-            );
-        }
-
-        if (!isStaticChartMode && japanSuccess) {
-            snapshotTasks.push(
-                saveChartSnapshot("jpop", jpopTracks)
-                    .then(changes => {
-                        jpopTracks = attachChanges(jpopTracks, changes);
-                    })
-                    .catch(error => {
-                        console.error("J-POP 순위 기록 오류:", error);
-                        warnings.push(`J-POP 순위 기록: ${error.message}`);
-                    })
-            );
-        }
-
-        await Promise.all(snapshotTasks);
-
-        if (koreaSuccess) {
-            renderChart(koreaList, kpopTracks, koreaCount);
-        }
-
-        if (japanSuccess) {
-            renderChart(japanList, jpopTracks, japanCount);
-        }
+        states
+            .filter(state => state.success)
+            .forEach(state => {
+                renderChart(state.config.list, state.tracks, state.config.count);
+            });
 
         const now = new Date();
+        const fulfilled = states.filter(state => state.success);
         const staticUpdate = isStaticChartMode
-            ? koreaResult.status === "fulfilled"
-                ? koreaResult.value.updatedAt
-                : japanResult.status === "fulfilled"
-                    ? japanResult.value.updatedAt
-                    : null
+            ? fulfilled[0]?.outcome.value.updatedAt || null
             : null;
-        const isInitialSnapshot = isStaticChartMode && (
-            (koreaResult.status === "fulfilled" && koreaResult.value.isInitialSnapshot) ||
-            (japanResult.status === "fulfilled" && japanResult.value.isInitialSnapshot)
-        );
+        const isInitialSnapshot = isStaticChartMode &&
+            fulfilled.some(state => state.outcome.value.isInitialSnapshot);
+
         const statusParts = [
             ...(isStaticChartMode
                 ? [isInitialSnapshot
                     ? "초기 스냅샷 · GitHub Actions 최초 수집 전"
                     : `마지막 차트 변경 반영: ${staticUpdate ? formatDateTime(staticUpdate) : "기록 없음"}`]
                 : [`마지막 조회: ${now.toLocaleString("ko-KR")}`]),
-            `K-POP ${koreaSuccess ? kpopTracks.length + "곡" : "수집 실패"}`,
-            `J-POP ${japanSuccess ? jpopTracks.length + "곡" : "수집 실패"}`
+            ...states.map(state =>
+                `${state.config.label} ${state.success ? state.tracks.length + "곡" : "수집 실패"}`
+            )
         ];
 
         if (errors.length) statusParts.push(errors.join(" / "));
@@ -565,8 +551,9 @@ async function refreshMusic() {
 
         updateTime.textContent = statusParts.join(" | ");
 
-        console.log("한국 음악 후보:", kpopTracks);
-        console.log("일본 음악 후보:", jpopTracks);
+        states.forEach(state => {
+            console.log(`${state.config.label} 음악 후보:`, state.tracks);
+        });
         console.log("수집 오류:", errors);
         console.log("수집 경고:", warnings);
 
@@ -575,6 +562,12 @@ async function refreshMusic() {
         updateTime.textContent = `차트 갱신 오류: ${error.message}`;
     } finally {
         isRefreshing = false;
+
+        if (pendingHashSection) {
+            jumpTo(pendingHashSection);
+            setActiveButton(navSections.indexOf(pendingHashSection));
+            pendingHashSection = null;
+        }
 
         if (refreshButton) {
             refreshButton.disabled = false;
@@ -592,13 +585,7 @@ function initializeTopButton() {
     if (!topButton) return;
 
     topButton.addEventListener("click", () => {
-        const topElement = document.getElementById("top");
-        if (topElement) {
-            topElement.scrollIntoView({
-                behavior: "smooth",
-                block: "start"
-            });
-        }
+        window.scrollTo({ top: 0, behavior: "smooth" });
     });
 }
 
@@ -609,6 +596,273 @@ function initializeTopButton() {
 function initializeRefreshButton() {
     if (!refreshButton) return;
     refreshButton.addEventListener("click", refreshMusic);
+}
+
+// =========================================
+// 13-1. 장르 메뉴: 상단 고정 + 가로 슬라이드 전환
+// =========================================
+
+// 실제 이동은 세로 스크롤이지만, 화면은 가로로 넘어가는 것처럼 보이게 한다.
+// 1) 현재 화면을 옆으로 밀어내며 흐리게 → 2) 그 사이 세로 위치를 즉시 이동
+// → 3) 새 섹션을 반대편에서 밀어 넣는다.
+// 방향은 메뉴 순서(K-POP → POP → J-POP)를 따른다.
+// 메뉴는 화면 상단에 고정되어 어느 차트에서든 바로 다른 장르로 이동할 수 있고,
+// 키보드 ←/→ 와 모바일 좌우 스와이프로도 장르를 넘길 수 있다.
+const SLIDE_OUT_MS = 260;
+const SLIDE_IN_MS = 380;
+const SECTION_GAP = 16; // 고정 메뉴와 섹션 제목 사이 여백(px)
+
+const chartNav = document.getElementById("chart-nav");
+let navButtons = [];
+let navSections = [];
+let isSliding = false;
+// #pop-chart 같은 주소로 들어온 경우, 차트 로딩이 끝난 뒤 그 위치로 이동한다.
+let pendingHashSection = null;
+
+function wait(ms) {
+    return new Promise(resolve => window.setTimeout(resolve, ms));
+}
+
+function nextFrame() {
+    return new Promise(resolve => requestAnimationFrame(() => resolve()));
+}
+
+function getNavHeight() {
+    return chartNav ? chartNav.getBoundingClientRect().height : 0;
+}
+
+// 고정 메뉴 높이만큼 앵커 이동 위치를 보정한다.
+function updateScrollPadding() {
+    document.documentElement.style.scrollPaddingTop =
+        `${Math.round(getNavHeight() + SECTION_GAP)}px`;
+}
+
+function getScrollPadding() {
+    const value = parseFloat(
+        getComputedStyle(document.documentElement).scrollPaddingTop
+    );
+    return Number.isNaN(value) ? 0 : value;
+}
+
+// 지금 화면에 보이는 장르 섹션의 순서(없으면 -1: 소개 영역)
+function getCurrentSectionIndex() {
+    // 페이지 맨 아래에 닿으면 마지막 장르로 본다.
+    const atBottom = window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 2;
+    if (atBottom && navSections.length) return navSections.length - 1;
+
+    const line = getNavHeight() + window.innerHeight * 0.3;
+    let current = -1;
+
+    navSections.forEach((section, index) => {
+        if (section.getBoundingClientRect().top <= line) current = index;
+    });
+
+    return current;
+}
+
+function setActiveButton(index) {
+    navButtons.forEach((button, buttonIndex) => {
+        const active = buttonIndex === index;
+        button.classList.toggle("is-active", active);
+        if (active) {
+            button.setAttribute("aria-current", "true");
+        } else {
+            button.removeAttribute("aria-current");
+        }
+    });
+}
+
+function jumpTo(section) {
+    const top = section.getBoundingClientRect().top +
+        window.scrollY - getScrollPadding();
+
+    // CSS의 smooth 스크롤을 잠시 끄고 즉시 이동
+    const root = document.documentElement;
+    const previous = root.style.scrollBehavior;
+    root.style.scrollBehavior = "auto";
+    window.scrollTo(0, Math.max(0, top));
+    root.style.scrollBehavior = previous;
+}
+
+async function slideToSection(section, direction) {
+    const stage = document.querySelector("main.container");
+    if (!stage) {
+        jumpTo(section);
+        return;
+    }
+
+    const distance = Math.min(window.innerWidth * 0.35, 420);
+    // direction 1: 다음 장르(현재 화면은 왼쪽으로, 새 화면은 오른쪽에서)
+    const outX = -direction * distance;
+    const inX = direction * distance;
+
+    isSliding = true;
+    stage.classList.add("is-sliding");
+
+    try {
+        // 1) 밀어내기
+        stage.style.transition =
+            `transform ${SLIDE_OUT_MS}ms cubic-bezier(0.55, 0, 1, 0.45), ` +
+            `opacity ${SLIDE_OUT_MS}ms ease-in, filter ${SLIDE_OUT_MS}ms ease-in`;
+        stage.style.transform = `translateX(${outX}px)`;
+        stage.style.opacity = "0";
+        stage.style.filter = "blur(2px)";
+        await wait(SLIDE_OUT_MS);
+
+        // 2) 보이지 않는 동안 세로 이동 + 반대편으로 옮겨 두기
+        stage.style.transition = "none";
+        jumpTo(section);
+        stage.style.transform = `translateX(${inX}px)`;
+        await nextFrame();
+        await nextFrame();
+
+        // 3) 밀어 넣기
+        stage.style.transition =
+            `transform ${SLIDE_IN_MS}ms cubic-bezier(0.22, 1, 0.36, 1), ` +
+            `opacity ${SLIDE_IN_MS}ms ease-out, filter ${SLIDE_IN_MS}ms ease-out`;
+        stage.style.transform = "translateX(0)";
+        stage.style.opacity = "1";
+        stage.style.filter = "none";
+        await wait(SLIDE_IN_MS);
+    } finally {
+        stage.style.transition = "";
+        stage.style.transform = "";
+        stage.style.opacity = "";
+        stage.style.filter = "";
+        stage.classList.remove("is-sliding");
+        isSliding = false;
+        setActiveButton(getCurrentSectionIndex());
+    }
+}
+
+// 메뉴 버튼·키보드·스와이프가 모두 이 함수로 장르를 이동한다.
+function goToChart(targetIndex) {
+    const target = navSections[targetIndex];
+    if (!target || isSliding) return;
+
+    const currentIndex = getCurrentSectionIndex();
+    // 주소창에는 #kpop-chart 같은 위치 표시를 남기지 않는다.
+
+    setActiveButton(targetIndex);
+
+    // 움직임 줄이기 설정을 켠 사용자에게는 애니메이션 없이 이동
+    const reduceMotion = window.matchMedia?.(
+        "(prefers-reduced-motion: reduce)"
+    );
+    if (reduceMotion?.matches) {
+        jumpTo(target);
+        return;
+    }
+
+    const direction = targetIndex < currentIndex ? -1 : 1;
+    slideToSection(target, direction);
+}
+
+function goToAdjacentChart(step) {
+    const currentIndex = getCurrentSectionIndex();
+    // 소개 영역(-1)에서 "다음"은 첫 장르, "이전"은 이동하지 않음
+    const targetIndex = currentIndex < 0
+        ? (step > 0 ? 0 : -1)
+        : currentIndex + step;
+
+    if (targetIndex >= 0 && targetIndex < navSections.length) {
+        goToChart(targetIndex);
+    }
+}
+
+function initializeChartNav() {
+    if (!chartNav) return;
+
+    const pairs = Array.from(chartNav.querySelectorAll('a[href^="#"]'))
+        .map(button => ({
+            button,
+            section: document.querySelector(button.getAttribute("href"))
+        }))
+        .filter(pair => pair.section);
+
+    navButtons = pairs.map(pair => pair.button);
+    navSections = pairs.map(pair => pair.section);
+
+    // #pop-chart 같은 주소로 들어온 경우 주소창은 정리하고,
+    // 차트가 다 그려진 뒤(refreshMusic 끝) 해당 장르로 이동한다.
+    if (location.hash) {
+        pendingHashSection = navSections.find(
+            section => `#${section.id}` === location.hash
+        ) || null;
+        history.replaceState(null, "", location.pathname + location.search);
+    }
+
+    if (!navSections.length) return;
+
+    // 1) 메뉴 버튼
+    navButtons.forEach((button, index) => {
+        button.addEventListener("click", event => {
+            event.preventDefault();
+            goToChart(index);
+        });
+    });
+
+    // 2) 스크롤 위치에 따라 현재 장르 버튼 강조 + 메뉴 그림자
+    let ticking = false;
+    function onScroll() {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(() => {
+            ticking = false;
+            chartNav.classList.toggle("is-stuck", window.scrollY > 0);
+            if (!isSliding) setActiveButton(getCurrentSectionIndex());
+        });
+    }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", () => {
+        updateScrollPadding();
+        onScroll();
+    });
+    updateScrollPadding();
+    onScroll();
+
+    // 3) 키보드 ←/→ (입력 중이거나 조합키를 누른 경우는 제외)
+    document.addEventListener("keydown", event => {
+        if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+        const tag = event.target?.tagName;
+        if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" ||
+            event.target?.isContentEditable) return;
+
+        if (event.key === "ArrowRight") {
+            event.preventDefault();
+            goToAdjacentChart(1);
+        } else if (event.key === "ArrowLeft") {
+            event.preventDefault();
+            goToAdjacentChart(-1);
+        }
+    });
+
+    // 4) 모바일 좌우 스와이프 (세로 스크롤과 구분되는 뚜렷한 가로 동작만 인식)
+    let touchStart = null;
+    document.addEventListener("touchstart", event => {
+        if (event.touches.length !== 1) {
+            touchStart = null;
+            return;
+        }
+        const touch = event.touches[0];
+        touchStart = { x: touch.clientX, y: touch.clientY, time: Date.now() };
+    }, { passive: true });
+
+    document.addEventListener("touchend", event => {
+        if (!touchStart) return;
+        const touch = event.changedTouches[0];
+        const dx = touch.clientX - touchStart.x;
+        const dy = touch.clientY - touchStart.y;
+        const elapsed = Date.now() - touchStart.time;
+        touchStart = null;
+
+        if (elapsed > 600) return;
+        if (Math.abs(dx) < 70 || Math.abs(dx) < Math.abs(dy) * 1.8) return;
+
+        // 왼쪽으로 밀면 다음 장르, 오른쪽으로 밀면 이전 장르
+        goToAdjacentChart(dx < 0 ? 1 : -1);
+    }, { passive: true });
 }
 
 // =========================================
@@ -627,6 +881,7 @@ function initializeApp() {
     console.log("MUSIC TREND WATCH 시작");
 
     initializeTopButton();
+    initializeChartNav();
     initializeRefreshButton();
     initializeAutoRefresh();
 

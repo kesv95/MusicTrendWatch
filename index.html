@@ -13,13 +13,15 @@
 
 <body>
 
+<!-- 장르 메뉴: 스크롤해도 화면 상단에 고정 -->
+<nav class="chart-nav" id="chart-nav" aria-label="장르 차트 이동">
+    <a href="#kpop-chart" class="nav-button">K-POP</a>
+    <a href="#pop-chart" class="nav-button">POP</a>
+    <a href="#jpop-chart" class="nav-button">J-POP</a>
+</nav>
+
 <!-- 헤더 -->
 <header class="top-header" id="top">
-
-    <nav class="chart-nav">
-        <a href="#kpop-chart" class="nav-button">K-POP</a>
-        <a href="#jpop-chart" class="nav-button">J-POP</a>
-    </nav>
 
     <div class="header-inner">
         <a href="./" class="logo">MUSIC<span>TREND</span></a>
@@ -40,7 +42,7 @@
 
         <p>
             Discover what's trending in the world of music.<br>
-            Explore the latest K-POP and J-POP trends.
+            Explore the latest K-POP, POP and J-POP trends.
         </p>
 
         <div class="hero-bottom">
@@ -91,6 +93,32 @@
     </section>
 
 
+    <!-- POP 차트 -->
+    <section class="chart-section" id="pop-chart">
+
+        <div class="section-heading">
+
+            <div>
+                <span class="section-subtitle">GLOBAL POP MUSIC</span>
+                <h2>POP <span>CHART</span></h2>
+                <p>글로벌 팝 트렌드 (미국 YouTube 음악 차트 기준)</p>
+            </div>
+
+            <div class="chart-count" id="pop-count">
+                0 TRACKS
+            </div>
+
+        </div>
+
+        <div class="track-grid" id="pop-list">
+            <div class="loading">
+                POP 데이터를 불러오는 중...
+            </div>
+        </div>
+
+    </section>
+
+
     <!-- J-POP 차트 -->
     <section class="chart-section" id="jpop-chart">
 
@@ -116,13 +144,6 @@
 
     </section>
 
-
-    <!-- 데이터 안내 -->
-    <p class="data-notice">
-        Data Source: YouTube Data API v3 · Music Category<br>
-        GitHub Pages 차트는 GitHub Actions가 15분 간격으로 갱신하고 이전 수집값과 비교합니다.<br>
-        첫 Actions 수집 전에는 저장된 초기 스냅샷이 보입니다.
-    </p>
 
 </main>
 

@@ -1,4 +1,4 @@
-"""Fetch the KR/JP YouTube Music charts and retain changes between runs."""
+"""Fetch the KR/JP/US(POP) YouTube Music charts and retain changes between runs."""
 
 import json
 import os
@@ -14,6 +14,8 @@ API_URL = "https://www.googleapis.com/youtube/v3/videos"
 COUNTRIES = {
     "korea": {"name": "South Korea", "region": "KR"},
     "japan": {"name": "Japan", "region": "JP"},
+    # POP 차트: YouTube API에는 전 세계 통합 차트가 없어 미국 음악 차트를 사용한다.
+    "global": {"name": "United States (Global Pop)", "region": "US"},
 }
 
 

@@ -38,15 +38,22 @@ SEARCH_QUERIES = {
         "region": "JP",
         "language": "ja",
     },
+    # POP: YouTube API에는 전 세계 통합 차트가 없으므로 미국 음악 차트를 기준으로 한다.
+    "global": {
+        "q": "pop music hits official music video",
+        "region": "US",
+        "language": "en",
+    },
 }
 COUNTRIES = {
     "korea": {"name": "South Korea", "code": "KR"},
     "japan": {"name": "Japan", "code": "JP"},
+    "global": {"name": "United States (Global Pop)", "code": "US"},
 }
 
 # 새 순위 기준은 기존 기록과 분리한다.
 # 기존 music_snapshots 행은 삭제하지 않고 그대로 보존한다.
-SNAPSHOT_CHARTS = {"kpop_v2", "jpop_v2"}
+SNAPSHOT_CHARTS = {"kpop_v2", "jpop_v2", "pop_v2"}
 
 
 def db_connect():
