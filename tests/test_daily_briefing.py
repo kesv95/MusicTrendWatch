@@ -25,10 +25,14 @@ def response(text="완성된 한국어 브리핑"):
     return result
 
 
-def chart(korea, japan=()):
+def chart(korea, japan=(), pop=()):
     return {
         "updated_at": "2026-11-23T14:55:00Z",
-        "countries": {"korea": {"data": list(korea)}, "japan": {"data": list(japan)}},
+        "countries": {
+            "korea": {"data": list(korea)},
+            "global": {"data": list(pop)},
+            "japan": {"data": list(japan)},
+        },
     }
 
 
@@ -78,6 +82,58 @@ class SnapshotTests(GuardRealNetwork):
         previous = {"countries": {"korea": [{"video_id": "a", "rank": 1, "view_count": 50}]}}
         t = snapshot_tracks(chart([track("a", 4, 40)]), previous)["korea"][0]
         self.assertEqual((t["rank_change"], t["view_change"]), (-3, -10))
+
+
+class PopChartTests(GuardRealNetwork):
+    """POP(global) 차트도 K-POP/J-POP과 같은 방식으로 스냅샷·브리핑에 포함된다."""
+
+    def test_pop_tracks_are_compared_day_over_day(self):
+        previous = {"countries": {"global": [{"video_id": "p", "rank": 6, "view_count": 100}]}}
+        current = chart([], pop=[track("p", 2, 180), track("q", 1, 50)])
+        tracks = {t["video_id"]: t for t in snapshot_tracks(current, previous)["global"]}
+        self.assertEqual((tracks["p"]["rank_change"], tracks["p"]["view_change"]), (4, 80))
+        self.assertTrue(tracks["q"]["is_new"])
+
+    def test_snapshot_before_pop_existed_is_not_counted_as_all_new(self):
+        # POP 추가 전 스냅샷: korea/japan만 있음 -> POP 30곡이 전부 "신규"가 되면 안 된다.
+        previous = {"countries": {
+            "korea": [{"video_id": "a", "rank": 1, "view_count": 1}],
+            "japan": [{"video_id": "j", "rank": 1, "view_count": 1}],
+        }}
+        current = chart([track("a", 1, 2)], [track("j", 1, 2)], [track("p", 1, 9, "팝곡"), track("q", 2, 8)])
+        countries = snapshot_tracks(current, previous)
+        self.assertFalse(any(t["is_new"] for t in countries["global"]))
+        self.assertTrue(all(t["rank_change"] is None for t in countries["global"]))
+        text = build_rule_briefing("2026-12-08", countries, "2026-12-07")
+        self.assertIn("POP: 1위 「팝곡」. 2026-12-07 스냅샷에 POP 차트가 없어", text)
+        self.assertNotIn("신규 진입 2곡", text)
+        self.assertIn("K-POP: 1위", text)
+        self.assertIn("J-POP: 1위", text)
+
+    def test_rule_briefing_orders_kpop_pop_jpop(self):
+        previous = {"countries": {
+            "korea": [{"video_id": "a", "rank": 1, "view_count": 1}],
+            "global": [{"video_id": "p", "rank": 1, "view_count": 1}],
+            "japan": [{"video_id": "j", "rank": 1, "view_count": 1}],
+        }}
+        current = chart([track("a", 1, 2)], [track("j", 1, 2)], [track("p", 1, 2, "팝곡")])
+        lines = build_rule_briefing("2026-12-08", snapshot_tracks(current, previous), "2026-12-07").splitlines()
+        self.assertEqual([line.split(":")[0] for line in lines[1:]], ["K-POP", "POP", "J-POP"])
+        self.assertIn("POP: 1위 「팝곡」(자리 유지).", lines[2])
+
+    def test_missing_pop_data_is_reported(self):
+        text = build_rule_briefing("2026-12-08", snapshot_tracks(chart([track("a", 1, 1)]), None))
+        self.assertIn("POP: 수집된 차트 데이터가 없습니다.", text)
+
+    def test_llm_prompt_includes_pop_and_flags_missing_baseline(self):
+        previous = {"countries": {"korea": [{"video_id": "a", "rank": 2, "view_count": 1}]}}
+        countries = snapshot_tracks(chart([track("a", 1, 5)], pop=[track("p", 1, 9, "팝원자료곡")]), previous)
+        post = Mock(side_effect=[response("분석"), response("검토"), response("최종")])
+        create_briefing("2026-12-08", countries, compared_to="2026-12-07", env=ALL_KEYS, post=post)
+        writer_prompt = post.call_args_list[2][1]["json"]["messages"][1]["content"]
+        self.assertIn("K-POP, POP, J-POP을 이 순서대로", writer_prompt)
+        self.assertIn("팝원자료곡", writer_prompt)
+        self.assertIn('"no_previous_data": ["POP"]', writer_prompt)
 
 
 class RuleBriefingTests(GuardRealNetwork):

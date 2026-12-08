@@ -24,7 +24,8 @@ import requests
 
 # KST is UTC+09:00 year-round; a fixed offset avoids requiring Windows tzdata.
 KST = timezone(timedelta(hours=9), name="KST")
-COUNTRIES = {"korea": "K-POP", "japan": "J-POP"}
+# 표시 순서는 사이트 메뉴와 같다. "global"은 미국 음악 차트 기반 POP 차트.
+COUNTRIES = {"korea": "K-POP", "global": "POP", "japan": "J-POP"}
 ROLES = ("analyst", "reviewer", "writer")
 DEFAULT_API_URL = "https://api.openai.com/v1/chat/completions"
 DEFAULT_MODEL = "gpt-4o-mini"
@@ -49,6 +50,9 @@ def snapshot_tracks(chart_data: dict[str, Any], previous: dict[str, Any] | None)
     result: dict[str, list[dict[str, Any]]] = {}
     old_countries = (previous or {}).get("countries", {})
     for country in COUNTRIES:
+        # 이전 스냅샷에 이 장르가 없으면(예: POP 추가 전 스냅샷) 비교 기준이 없는 것으로
+        # 본다. 그렇지 않으면 첫날 모든 곡이 "신규 진입"으로 잘못 집계된다.
+        has_baseline = previous is not None and bool(old_countries.get(country))
         old_by_id = {
             str(track.get("video_id")): track
             for track in old_countries.get(country, [])
@@ -75,7 +79,7 @@ def snapshot_tracks(chart_data: dict[str, Any], previous: dict[str, Any] | None)
                 "previous_rank": old_rank,
                 "rank_change": old_rank - rank if old_rank else None,  # positive = moved up
                 "view_change": views - old_views if old_views is not None else None,
-                "is_new": previous is not None and old is None,
+                "is_new": has_baseline and old is None,
             })
         tracks.sort(key=lambda t: t["rank"] or 10**6)
         result[country] = tracks
@@ -92,6 +96,8 @@ def summarize(countries: dict[str, list[dict[str, Any]]]) -> dict[str, dict[str,
         down = sorted((t for t in known if t["rank_change"] < 0), key=lambda t: (t["rank_change"], t["rank"]))
         views = sorted((t for t in tracks if t["view_change"] is not None), key=lambda t: -t["view_change"])
         summary[country] = {
+            # 전일 스냅샷에 이 장르가 있었는지 (없으면 모든 곡의 비교값이 비어 있다)
+            "has_baseline": any(t["previous_rank"] is not None or t["is_new"] for t in tracks),
             "track_count": len(tracks),
             "compared_count": len(known),
             "new_entries": [t["title"] for t in tracks if t["is_new"]],
@@ -109,8 +115,9 @@ def build_rule_briefing(day: str, countries: dict[str, list[dict[str, Any]]], co
     else:
         header = f"{day} KST 마감 기준 데일리 차트 브리핑입니다."
     parts = [header]
+    summary = summarize(countries)
     for country, label in COUNTRIES.items():
-        s = summarize(countries)[country]
+        s = summary[country]
         if not s["track_count"]:
             parts.append(f"{label}: 수집된 차트 데이터가 없습니다.")
             continue
@@ -119,6 +126,12 @@ def build_rule_briefing(day: str, countries: dict[str, list[dict[str, Any]]], co
             parts.append(
                 f"{label}: 1위 「{top['title']}」. "
                 "전일 비교 스냅샷이 없어 순위·조회수 변화는 다음 마감부터 제공됩니다."
+            )
+            continue
+        if not s["has_baseline"]:
+            parts.append(
+                f"{label}: 1위 「{top['title']}」. "
+                f"{compared_to} 스냅샷에 {label} 차트가 없어 순위·조회수 변화는 다음 마감부터 제공됩니다."
             )
             continue
         if top["is_new"]:
@@ -176,8 +189,20 @@ def _llm_payload(day: str, compared_to: str | None, countries: dict[str, list[di
         COUNTRIES[c]: [{k: t[k] for k in keep} for t in countries.get(c, [])]
         for c in COUNTRIES
     }
+    summary = summarize(countries)
+    no_previous = [
+        label for country, label in COUNTRIES.items()
+        if summary[country]["track_count"] and not summary[country]["has_baseline"]
+    ]
     return json.dumps(
-        {"date": day, "compared_to": compared_to, "rank_change_note": "양수=상승", "charts": compact},
+        {
+            "date": day,
+            "compared_to": compared_to,
+            "rank_change_note": "양수=상승",
+            # 전일 스냅샷이 없어 변화 수치를 쓸 수 없는 장르
+            "no_previous_data": no_previous,
+            "charts": compact,
+        },
         ensure_ascii=False,
     )
 
@@ -208,8 +233,9 @@ def create_briefing(
         )
         draft = call_llm(
             "writer",
-            "검토 메모의 교정 사항을 반영해 K-POP과 J-POP을 모두 다루는 한국어 3~5문장 데일리 브리핑을 작성하세요. "
-            f"원자료에 없는 수치는 쓰지 마세요.\n날짜: {day} (비교 기준 {compared_to})\n원자료: {data}\n분석: {analysis}\n검토 메모: {review}",
+            "검토 메모의 교정 사항을 반영해 K-POP, POP, J-POP을 이 순서대로 모두 다루는 한국어 4~6문장 데일리 브리핑을 작성하세요. "
+            "원자료에 없는 수치는 쓰지 말고, no_previous_data에 있는 장르는 1위 곡만 소개하고 변화는 다음 마감부터 제공된다고 쓰세요."
+            f"\n날짜: {day} (비교 기준 {compared_to})\n원자료: {data}\n분석: {analysis}\n검토 메모: {review}",
             env=env, post=post,
         )
         return draft, "llm"
