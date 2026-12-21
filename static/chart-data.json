@@ -1,6 +1,6 @@
 {
   "source": "YouTube Data API v3",
-  "updated_at": "2026-12-20T23:14:58+00:00",
+  "updated_at": "2026-12-21T02:10:41+00:00",
   "countries": {
     "korea": {
       "country": "korea",
@@ -17,12 +17,12 @@
           "channel": "AnythingBecomeMoe",
           "thumbnail": "https://i.ytimg.com/vi/cCpBqHKPh-E/mqdefault.jpg",
           "published_at": "2026-12-18T09:00:08Z",
-          "view_count": 3588979,
+          "view_count": 3686404,
           "url": "https://www.youtube.com/watch?v=cCpBqHKPh-E",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 122887
+          "view_difference": 97425
         },
         {
           "rank": 2,
@@ -34,12 +34,12 @@
           "channel": "CODE KUNST - Topic",
           "thumbnail": "https://i.ytimg.com/vi/12s3TIigzeI/mqdefault.jpg",
           "published_at": "2026-12-03T09:02:33Z",
-          "view_count": 19659706,
+          "view_count": 19767974,
           "url": "https://www.youtube.com/watch?v=12s3TIigzeI",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 98417
+          "view_difference": 108268
         },
         {
           "rank": 3,
@@ -51,12 +51,12 @@
           "channel": "BE'O - Topic",
           "thumbnail": "https://i.ytimg.com/vi/R7cHKQ2rw7w/mqdefault.jpg",
           "published_at": "2026-12-16T09:04:16Z",
-          "view_count": 479975,
+          "view_count": 495476,
           "url": "https://www.youtube.com/watch?v=R7cHKQ2rw7w",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 5302
+          "view_difference": 15501
         },
         {
           "rank": 4,
@@ -68,12 +68,12 @@
           "channel": "John Park - Topic",
           "thumbnail": "https://i.ytimg.com/vi/rIYlA2j5WBI/mqdefault.jpg",
           "published_at": "2026-12-12T09:02:32Z",
-          "view_count": 893656,
+          "view_count": 908953,
           "url": "https://www.youtube.com/watch?v=rIYlA2j5WBI",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 4084
+          "view_difference": 15297
         },
         {
           "rank": 5,
@@ -85,33 +85,16 @@
           "channel": "RYU MIN HEE - Topic",
           "thumbnail": "https://i.ytimg.com/vi/kqW00xucSkU/mqdefault.jpg",
           "published_at": "2026-12-14T09:00:19Z",
-          "view_count": 508333,
+          "view_count": 520974,
           "url": "https://www.youtube.com/watch?v=kqW00xucSkU",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 4537
+          "view_difference": 12641
         },
         {
           "rank": 6,
           "original_rank": 6,
-          "source_type": "chart",
-          "video_id": "OLpUvNGm124",
-          "title": "Love TWO",
-          "artist": "Roy Kim - Topic",
-          "channel": "Roy Kim - Topic",
-          "thumbnail": "https://i.ytimg.com/vi/OLpUvNGm124/mqdefault.jpg",
-          "published_at": "2026-12-05T09:03:58Z",
-          "view_count": 1137792,
-          "url": "https://www.youtube.com/watch?v=OLpUvNGm124",
-          "rank_status": "SAME",
-          "rank_difference": 0,
-          "view_status": "UP",
-          "view_difference": 4167
-        },
-        {
-          "rank": 7,
-          "original_rank": 7,
           "source_type": "chart",
           "video_id": "GloRdus61bw",
           "title": "A Beautiful Farewell",
@@ -119,12 +102,29 @@
           "channel": "slowly - Topic",
           "thumbnail": "https://i.ytimg.com/vi/GloRdus61bw/mqdefault.jpg",
           "published_at": "2026-12-15T09:03:04Z",
-          "view_count": 541838,
+          "view_count": 563949,
           "url": "https://www.youtube.com/watch?v=GloRdus61bw",
-          "rank_status": "SAME",
-          "rank_difference": 0,
+          "rank_status": "UP",
+          "rank_difference": 1,
           "view_status": "UP",
-          "view_difference": 7070
+          "view_difference": 22111
+        },
+        {
+          "rank": 7,
+          "original_rank": 7,
+          "source_type": "chart",
+          "video_id": "OLpUvNGm124",
+          "title": "Love TWO",
+          "artist": "Roy Kim - Topic",
+          "channel": "Roy Kim - Topic",
+          "thumbnail": "https://i.ytimg.com/vi/OLpUvNGm124/mqdefault.jpg",
+          "published_at": "2026-12-05T09:03:58Z",
+          "view_count": 1152611,
+          "url": "https://www.youtube.com/watch?v=OLpUvNGm124",
+          "rank_status": "DOWN",
+          "rank_difference": -1,
+          "view_status": "UP",
+          "view_difference": 14819
         },
         {
           "rank": 8,
@@ -136,12 +136,12 @@
           "channel": "정 점 - Topic",
           "thumbnail": "https://i.ytimg.com/vi/M3ubvEQqq-o/mqdefault.jpg",
           "published_at": "2026-12-15T03:05:12Z",
-          "view_count": 145257,
+          "view_count": 160841,
           "url": "https://www.youtube.com/watch?v=M3ubvEQqq-o",
-          "rank_status": "UP",
-          "rank_difference": 1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 5067
+          "view_difference": 15584
         },
         {
           "rank": 9,
@@ -153,12 +153,12 @@
           "channel": "Lee yoon hee - Topic",
           "thumbnail": "https://i.ytimg.com/vi/TGPA37jWtJg/mqdefault.jpg",
           "published_at": "2026-12-13T03:03:04Z",
-          "view_count": 525114,
+          "view_count": 528816,
           "url": "https://www.youtube.com/watch?v=TGPA37jWtJg",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 1750
+          "view_difference": 3702
         },
         {
           "rank": 10,
@@ -170,12 +170,12 @@
           "channel": "커버 - Topic",
           "thumbnail": "https://i.ytimg.com/vi/50lYGY3F8_s/mqdefault.jpg",
           "published_at": "2026-12-12T01:09:55Z",
-          "view_count": 512999,
+          "view_count": 525928,
           "url": "https://www.youtube.com/watch?v=50lYGY3F8_s",
-          "rank_status": "UP",
-          "rank_difference": 1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 4264
+          "view_difference": 12929
         },
         {
           "rank": 11,
@@ -187,12 +187,12 @@
           "channel": "Sik-K - Topic",
           "thumbnail": "https://i.ytimg.com/vi/TQLVa3iVtTw/mqdefault.jpg",
           "published_at": "2026-12-10T09:02:38Z",
-          "view_count": 942159,
+          "view_count": 952038,
           "url": "https://www.youtube.com/watch?v=TQLVa3iVtTw",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 3674
+          "view_difference": 9879
         },
         {
           "rank": 12,
@@ -204,12 +204,12 @@
           "channel": "Jung Seung Hwan - Topic",
           "thumbnail": "https://i.ytimg.com/vi/8bYeqF9EqN8/mqdefault.jpg",
           "published_at": "2026-12-12T09:05:08Z",
-          "view_count": 395280,
+          "view_count": 403253,
           "url": "https://www.youtube.com/watch?v=8bYeqF9EqN8",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 2106
+          "view_difference": 7973
         },
         {
           "rank": 13,
@@ -221,12 +221,12 @@
           "channel": "E.ul - Topic",
           "thumbnail": "https://i.ytimg.com/vi/EjcP7B2FyXU/mqdefault.jpg",
           "published_at": "2026-12-13T03:02:38Z",
-          "view_count": 363130,
+          "view_count": 368688,
           "url": "https://www.youtube.com/watch?v=EjcP7B2FyXU",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 1739
+          "view_difference": 5558
         },
         {
           "rank": 14,
@@ -238,12 +238,12 @@
           "channel": "John Park - Topic",
           "thumbnail": "https://i.ytimg.com/vi/tvNRE7SfBSQ/mqdefault.jpg",
           "published_at": "2026-12-05T09:02:33Z",
-          "view_count": 1555612,
+          "view_count": 1571223,
           "url": "https://www.youtube.com/watch?v=tvNRE7SfBSQ",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 4027
+          "view_difference": 15611
         },
         {
           "rank": 15,
@@ -255,12 +255,12 @@
           "channel": "ILLIT",
           "thumbnail": "https://i.ytimg.com/vi/wMGpj3HZjHE/mqdefault.jpg",
           "published_at": "2026-12-16T11:00:00Z",
-          "view_count": 4564611,
+          "view_count": 4599166,
           "url": "https://www.youtube.com/watch?v=wMGpj3HZjHE",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 47146
+          "view_difference": 34555
         },
         {
           "rank": 16,
@@ -272,12 +272,12 @@
           "channel": "CODE KUNST - Topic",
           "thumbnail": "https://i.ytimg.com/vi/fKUKduhTP9I/mqdefault.jpg",
           "published_at": "2026-12-03T09:05:30Z",
-          "view_count": 3168552,
+          "view_count": 3189541,
           "url": "https://www.youtube.com/watch?v=fKUKduhTP9I",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 8176
+          "view_difference": 20989
         },
         {
           "rank": 17,
@@ -289,12 +289,12 @@
           "channel": "YENA - Topic",
           "thumbnail": "https://i.ytimg.com/vi/jLU9OJI9YZ4/mqdefault.jpg",
           "published_at": "2026-12-05T09:02:20Z",
-          "view_count": 781395,
+          "view_count": 790144,
           "url": "https://www.youtube.com/watch?v=jLU9OJI9YZ4",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 2440
+          "view_difference": 8749
         },
         {
           "rank": 18,
@@ -306,12 +306,12 @@
           "channel": "Yountoven - Topic",
           "thumbnail": "https://i.ytimg.com/vi/pYhbFj-nMuA/mqdefault.jpg",
           "published_at": "2026-12-14T09:04:21Z",
-          "view_count": 285420,
+          "view_count": 291227,
           "url": "https://www.youtube.com/watch?v=pYhbFj-nMuA",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 2665
+          "view_difference": 5807
         },
         {
           "rank": 19,
@@ -323,12 +323,12 @@
           "channel": "Joob A - Topic",
           "thumbnail": "https://i.ytimg.com/vi/5ww7EojtJyY/mqdefault.jpg",
           "published_at": "2026-12-10T09:03:19Z",
-          "view_count": 631392,
+          "view_count": 636180,
           "url": "https://www.youtube.com/watch?v=5ww7EojtJyY",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 2286
+          "view_difference": 4788
         },
         {
           "rank": 20,
@@ -340,12 +340,12 @@
           "channel": "Kenshi Yonezu - Topic",
           "thumbnail": "https://i.ytimg.com/vi/bCDiytEKOPs/mqdefault.jpg",
           "published_at": "2026-12-13T10:00:01Z",
-          "view_count": 973468,
+          "view_count": 984823,
           "url": "https://www.youtube.com/watch?v=bCDiytEKOPs",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 8280
+          "view_difference": 11355
         },
         {
           "rank": 21,
@@ -357,12 +357,12 @@
           "channel": "YENA - Topic",
           "thumbnail": "https://i.ytimg.com/vi/NjBqFGzxWYs/mqdefault.jpg",
           "published_at": "2026-12-12T09:04:36Z",
-          "view_count": 272521,
+          "view_count": 279659,
           "url": "https://www.youtube.com/watch?v=NjBqFGzxWYs",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 1608
+          "view_difference": 7138
         },
         {
           "rank": 22,
@@ -374,12 +374,12 @@
           "channel": "Im Ga Young - Topic",
           "thumbnail": "https://i.ytimg.com/vi/feFu8JlE9kc/mqdefault.jpg",
           "published_at": "2026-12-12T03:04:59Z",
-          "view_count": 1152831,
+          "view_count": 1155888,
           "url": "https://www.youtube.com/watch?v=feFu8JlE9kc",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 1167
+          "view_difference": 3057
         },
         {
           "rank": 23,
@@ -391,50 +391,16 @@
           "channel": "Yeso - Topic",
           "thumbnail": "https://i.ytimg.com/vi/dRhZs-8nMyA/mqdefault.jpg",
           "published_at": "2026-12-08T09:03:07Z",
-          "view_count": 518852,
+          "view_count": 521174,
           "url": "https://www.youtube.com/watch?v=dRhZs-8nMyA",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 1204
+          "view_difference": 2322
         },
         {
           "rank": 24,
           "original_rank": 24,
-          "source_type": "chart",
-          "video_id": "fa0CE20a_9o",
-          "title": "Prelude",
-          "artist": "JEONG EUNJI - Topic",
-          "channel": "JEONG EUNJI - Topic",
-          "thumbnail": "https://i.ytimg.com/vi/fa0CE20a_9o/mqdefault.jpg",
-          "published_at": "2026-12-05T09:02:47Z",
-          "view_count": 647035,
-          "url": "https://www.youtube.com/watch?v=fa0CE20a_9o",
-          "rank_status": "SAME",
-          "rank_difference": 0,
-          "view_status": "UP",
-          "view_difference": 1869
-        },
-        {
-          "rank": 25,
-          "original_rank": 25,
-          "source_type": "chart",
-          "video_id": "RsbwaXJJssQ",
-          "title": "Kaylee (Feat. DIMO REX)",
-          "artist": "CODE KUNST - Topic",
-          "channel": "CODE KUNST - Topic",
-          "thumbnail": "https://i.ytimg.com/vi/RsbwaXJJssQ/mqdefault.jpg",
-          "published_at": "2026-12-03T09:04:52Z",
-          "view_count": 1907023,
-          "url": "https://www.youtube.com/watch?v=RsbwaXJJssQ",
-          "rank_status": "SAME",
-          "rank_difference": 0,
-          "view_status": "UP",
-          "view_difference": 3681
-        },
-        {
-          "rank": 26,
-          "original_rank": 26,
           "source_type": "chart",
           "video_id": "vzs2oZKzUAQ",
           "title": "Baby, can’t you see?",
@@ -442,16 +408,33 @@
           "channel": "Chan - Topic",
           "thumbnail": "https://i.ytimg.com/vi/vzs2oZKzUAQ/mqdefault.jpg",
           "published_at": "2026-12-18T03:01:36Z",
-          "view_count": 112038,
+          "view_count": 119466,
           "url": "https://www.youtube.com/watch?v=vzs2oZKzUAQ",
           "rank_status": "UP",
-          "rank_difference": 1,
+          "rank_difference": 2,
           "view_status": "UP",
-          "view_difference": 2491
+          "view_difference": 7428
         },
         {
-          "rank": 27,
-          "original_rank": 27,
+          "rank": 25,
+          "original_rank": 25,
+          "source_type": "chart",
+          "video_id": "fa0CE20a_9o",
+          "title": "Prelude",
+          "artist": "JEONG EUNJI - Topic",
+          "channel": "JEONG EUNJI - Topic",
+          "thumbnail": "https://i.ytimg.com/vi/fa0CE20a_9o/mqdefault.jpg",
+          "published_at": "2026-12-05T09:02:47Z",
+          "view_count": 653413,
+          "url": "https://www.youtube.com/watch?v=fa0CE20a_9o",
+          "rank_status": "DOWN",
+          "rank_difference": -1,
+          "view_status": "UP",
+          "view_difference": 6378
+        },
+        {
+          "rank": 26,
+          "original_rank": 26,
           "source_type": "chart",
           "video_id": "Y8hm97Bc7Og",
           "title": "어떤 말도 어떤 단어로도",
@@ -459,12 +442,29 @@
           "channel": "NaBin - Topic",
           "thumbnail": "https://i.ytimg.com/vi/Y8hm97Bc7Og/mqdefault.jpg",
           "published_at": "2026-12-13T03:02:13Z",
-          "view_count": 376904,
+          "view_count": 380493,
           "url": "https://www.youtube.com/watch?v=Y8hm97Bc7Og",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
+          "rank_status": "UP",
+          "rank_difference": 1,
           "view_status": "UP",
-          "view_difference": 1912
+          "view_difference": 3589
+        },
+        {
+          "rank": 27,
+          "original_rank": 27,
+          "source_type": "chart",
+          "video_id": "RsbwaXJJssQ",
+          "title": "Kaylee (Feat. DIMO REX)",
+          "artist": "CODE KUNST - Topic",
+          "channel": "CODE KUNST - Topic",
+          "thumbnail": "https://i.ytimg.com/vi/RsbwaXJJssQ/mqdefault.jpg",
+          "published_at": "2026-12-03T09:04:52Z",
+          "view_count": 1917440,
+          "url": "https://www.youtube.com/watch?v=RsbwaXJJssQ",
+          "rank_status": "DOWN",
+          "rank_difference": -2,
+          "view_status": "UP",
+          "view_difference": 10417
         },
         {
           "rank": 28,
@@ -476,12 +476,12 @@
           "channel": "Stray Kids - Topic",
           "thumbnail": "https://i.ytimg.com/vi/6qz_nkDlcQo/mqdefault.jpg",
           "published_at": "2026-12-17T05:02:52Z",
-          "view_count": 407342,
+          "view_count": 419781,
           "url": "https://www.youtube.com/watch?v=6qz_nkDlcQo",
-          "rank_status": "UP",
-          "rank_difference": 1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 9432
+          "view_difference": 12439
         },
         {
           "rank": 29,
@@ -493,12 +493,12 @@
           "channel": "Jeong Dong Won - Topic",
           "thumbnail": "https://i.ytimg.com/vi/T5zDIlnqaB8/mqdefault.jpg",
           "published_at": "2026-12-15T09:01:22Z",
-          "view_count": 201568,
+          "view_count": 205847,
           "url": "https://www.youtube.com/watch?v=T5zDIlnqaB8",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 2055
+          "view_difference": 4279
         },
         {
           "rank": 30,
@@ -510,15 +510,15 @@
           "channel": "TRAP CHICK 트랩칙",
           "thumbnail": "https://i.ytimg.com/vi/Vt-iCfowxfI/mqdefault.jpg",
           "published_at": "2026-12-05T11:00:11Z",
-          "view_count": 11156541,
+          "view_count": 11215875,
           "url": "https://www.youtube.com/watch?v=Vt-iCfowxfI",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 81696
+          "view_difference": 59334
         }
       ],
-      "updated_at": "2026-12-20T23:14:58+00:00"
+      "updated_at": "2026-12-21T02:10:41+00:00"
     },
     "japan": {
       "country": "japan",
@@ -535,12 +535,12 @@
           "channel": "Kenshi Yonezu  米津玄師",
           "thumbnail": "https://i.ytimg.com/vi/khwBi-fJ1Wo/mqdefault.jpg",
           "published_at": "2026-12-14T11:02:38Z",
-          "view_count": 6971638,
+          "view_count": 7030523,
           "url": "https://www.youtube.com/watch?v=khwBi-fJ1Wo",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 33150
+          "view_difference": 58885
         },
         {
           "rank": 2,
@@ -552,12 +552,12 @@
           "channel": "超特急",
           "thumbnail": "https://i.ytimg.com/vi/2Q7A8fFKjzA/mqdefault.jpg",
           "published_at": "2026-12-16T11:00:28Z",
-          "view_count": 1104560,
+          "view_count": 1125003,
           "url": "https://www.youtube.com/watch?v=2Q7A8fFKjzA",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 6971
+          "view_difference": 20443
         },
         {
           "rank": 3,
@@ -569,12 +569,12 @@
           "channel": "Number_i",
           "thumbnail": "https://i.ytimg.com/vi/tjNEsUV9JRk/mqdefault.jpg",
           "published_at": "2026-12-20T15:00:08Z",
-          "view_count": 3286890,
+          "view_count": 4640986,
           "url": "https://www.youtube.com/watch?v=tjNEsUV9JRk",
-          "rank_status": "UP",
-          "rank_difference": 5,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 752124
+          "view_difference": 1354096
         },
         {
           "rank": 4,
@@ -586,12 +586,12 @@
           "channel": "KO1KEYZ",
           "thumbnail": "https://i.ytimg.com/vi/CPs1FSFN38E/mqdefault.jpg",
           "published_at": "2026-12-14T12:00:08Z",
-          "view_count": 5524889,
+          "view_count": 5544108,
           "url": "https://www.youtube.com/watch?v=CPs1FSFN38E",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 13610
+          "view_difference": 19219
         },
         {
           "rank": 5,
@@ -603,33 +603,16 @@
           "channel": "Fujii Kaze",
           "thumbnail": "https://i.ytimg.com/vi/zKsrs73wLJ8/mqdefault.jpg",
           "published_at": "2026-12-17T09:00:03Z",
-          "view_count": 1241605,
+          "view_count": 1254937,
           "url": "https://www.youtube.com/watch?v=zKsrs73wLJ8",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 10136
+          "view_difference": 13332
         },
         {
           "rank": 6,
           "original_rank": 6,
-          "source_type": "chart",
-          "video_id": "ZiKayKXggHA",
-          "title": "B&ZAI【BLACK FIRE(NEWS)】LIVE TOUR 2026 -ROCK’N’DOL- in 日本武道館 より",
-          "artist": "ジュニアCHANNEL",
-          "channel": "ジュニアCHANNEL",
-          "thumbnail": "https://i.ytimg.com/vi/ZiKayKXggHA/mqdefault.jpg",
-          "published_at": "2026-12-11T11:00:32Z",
-          "view_count": 1083928,
-          "url": "https://www.youtube.com/watch?v=ZiKayKXggHA",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
-          "view_status": "UP",
-          "view_difference": 783
-        },
-        {
-          "rank": 7,
-          "original_rank": 7,
           "source_type": "chart",
           "video_id": "WJsW1LmLNNY",
           "title": "＝LOVE（イコールラブ）/ 恋、はじめました。 -from 9th ANNIVERSARY PREMIUM CONCERT- 【LIVE full】",
@@ -637,12 +620,29 @@
           "channel": "＝LOVE（イコールラブ）公式チャンネル",
           "thumbnail": "https://i.ytimg.com/vi/WJsW1LmLNNY/mqdefault.jpg",
           "published_at": "2026-12-17T11:00:33Z",
-          "view_count": 881344,
+          "view_count": 898743,
           "url": "https://www.youtube.com/watch?v=WJsW1LmLNNY",
+          "rank_status": "UP",
+          "rank_difference": 1,
+          "view_status": "UP",
+          "view_difference": 17399
+        },
+        {
+          "rank": 7,
+          "original_rank": 7,
+          "source_type": "chart",
+          "video_id": "ZiKayKXggHA",
+          "title": "B&ZAI【BLACK FIRE(NEWS)】LIVE TOUR 2026 -ROCK’N’DOL- in 日本武道館 より",
+          "artist": "ジュニアCHANNEL",
+          "channel": "ジュニアCHANNEL",
+          "thumbnail": "https://i.ytimg.com/vi/ZiKayKXggHA/mqdefault.jpg",
+          "published_at": "2026-12-11T11:00:32Z",
+          "view_count": 1085597,
+          "url": "https://www.youtube.com/watch?v=ZiKayKXggHA",
           "rank_status": "DOWN",
           "rank_difference": -1,
           "view_status": "UP",
-          "view_difference": 8608
+          "view_difference": 1669
         },
         {
           "rank": 8,
@@ -654,12 +654,12 @@
           "channel": "Meychan",
           "thumbnail": "https://i.ytimg.com/vi/QTES-Ku-Cb0/mqdefault.jpg",
           "published_at": "2026-12-16T10:00:25Z",
-          "view_count": 773982,
+          "view_count": 787548,
           "url": "https://www.youtube.com/watch?v=QTES-Ku-Cb0",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 6787
+          "view_difference": 13566
         },
         {
           "rank": 9,
@@ -671,12 +671,12 @@
           "channel": "優里ちゃんねる【公式】",
           "thumbnail": "https://i.ytimg.com/vi/uJrqqUtl410/mqdefault.jpg",
           "published_at": "2026-12-16T10:00:20Z",
-          "view_count": 562957,
+          "view_count": 571868,
           "url": "https://www.youtube.com/watch?v=uJrqqUtl410",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 3518
+          "view_difference": 8911
         },
         {
           "rank": 10,
@@ -688,12 +688,12 @@
           "channel": "SixTONES",
           "thumbnail": "https://i.ytimg.com/vi/MjsZNCn89OA/mqdefault.jpg",
           "published_at": "2026-12-11T13:00:13Z",
-          "view_count": 4128705,
+          "view_count": 4154504,
           "url": "https://www.youtube.com/watch?v=MjsZNCn89OA",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 16759
+          "view_difference": 25799
         },
         {
           "rank": 11,
@@ -705,12 +705,12 @@
           "channel": "原因は自分にある。Official",
           "thumbnail": "https://i.ytimg.com/vi/nqu_-c9WubI/mqdefault.jpg",
           "published_at": "2026-12-13T12:00:30Z",
-          "view_count": 938042,
+          "view_count": 945358,
           "url": "https://www.youtube.com/watch?v=nqu_-c9WubI",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 3193
+          "view_difference": 7316
         },
         {
           "rank": 12,
@@ -722,12 +722,12 @@
           "channel": "ILLIT",
           "thumbnail": "https://i.ytimg.com/vi/wMGpj3HZjHE/mqdefault.jpg",
           "published_at": "2026-12-16T11:00:00Z",
-          "view_count": 4564611,
+          "view_count": 4599166,
           "url": "https://www.youtube.com/watch?v=wMGpj3HZjHE",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 47146
+          "view_difference": 34555
         },
         {
           "rank": 13,
@@ -739,12 +739,12 @@
           "channel": "back number",
           "thumbnail": "https://i.ytimg.com/vi/xDiYQl0XfYo/mqdefault.jpg",
           "published_at": "2026-12-11T11:00:18Z",
-          "view_count": 1360288,
+          "view_count": 1374029,
           "url": "https://www.youtube.com/watch?v=xDiYQl0XfYo",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 8366
+          "view_difference": 13741
         },
         {
           "rank": 14,
@@ -756,12 +756,12 @@
           "channel": "SixTONES",
           "thumbnail": "https://i.ytimg.com/vi/t_U1Llo9S9w/mqdefault.jpg",
           "published_at": "2026-12-15T13:00:22Z",
-          "view_count": 908307,
+          "view_count": 913426,
           "url": "https://www.youtube.com/watch?v=t_U1Llo9S9w",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 2628
+          "view_difference": 5119
         },
         {
           "rank": 15,
@@ -773,12 +773,12 @@
           "channel": "BE:FIRST Official",
           "thumbnail": "https://i.ytimg.com/vi/BKXA1s0fmL0/mqdefault.jpg",
           "published_at": "2026-12-14T13:00:24Z",
-          "view_count": 860448,
+          "view_count": 874242,
           "url": "https://www.youtube.com/watch?v=BKXA1s0fmL0",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 5689
+          "view_difference": 13794
         },
         {
           "rank": 16,
@@ -790,12 +790,12 @@
           "channel": "GRe4N BOYZ",
           "thumbnail": "https://i.ytimg.com/vi/lQUp5niLGiE/mqdefault.jpg",
           "published_at": "2026-12-15T11:00:07Z",
-          "view_count": 851993,
+          "view_count": 860967,
           "url": "https://www.youtube.com/watch?v=lQUp5niLGiE",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 7623
+          "view_difference": 8974
         },
         {
           "rank": 17,
@@ -807,12 +807,12 @@
           "channel": "BE:FIRST Official",
           "thumbnail": "https://i.ytimg.com/vi/yoeae5c7y0U/mqdefault.jpg",
           "published_at": "2026-12-10T11:00:12Z",
-          "view_count": 1135210,
+          "view_count": 1142157,
           "url": "https://www.youtube.com/watch?v=yoeae5c7y0U",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 2963
+          "view_difference": 6947
         },
         {
           "rank": 18,
@@ -824,12 +824,12 @@
           "channel": "優里ちゃんねる【公式】",
           "thumbnail": "https://i.ytimg.com/vi/812iIbmSffY/mqdefault.jpg",
           "published_at": "2026-12-15T10:00:07Z",
-          "view_count": 445332,
+          "view_count": 449851,
           "url": "https://www.youtube.com/watch?v=812iIbmSffY",
-          "rank_status": "UP",
-          "rank_difference": 1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 2183
+          "view_difference": 4519
         },
         {
           "rank": 19,
@@ -841,12 +841,12 @@
           "channel": "HANA official",
           "thumbnail": "https://i.ytimg.com/vi/qqzq7svqWCM/mqdefault.jpg",
           "published_at": "2026-12-14T12:30:26Z",
-          "view_count": 1096271,
+          "view_count": 1100427,
           "url": "https://www.youtube.com/watch?v=qqzq7svqWCM",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 2722
+          "view_difference": 4156
         },
         {
           "rank": 20,
@@ -858,12 +858,12 @@
           "channel": "Ayumu Imazu",
           "thumbnail": "https://i.ytimg.com/vi/Y7FBXiPpfDo/mqdefault.jpg",
           "published_at": "2026-12-04T13:00:11Z",
-          "view_count": 3968028,
+          "view_count": 3984697,
           "url": "https://www.youtube.com/watch?v=Y7FBXiPpfDo",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 8057
+          "view_difference": 16669
         },
         {
           "rank": 21,
@@ -875,12 +875,12 @@
           "channel": "Kazunari Ninomiya - Topic",
           "thumbnail": "https://i.ytimg.com/vi/_gSOxvXdK-M/mqdefault.jpg",
           "published_at": "2026-12-15T15:05:00Z",
-          "view_count": 264809,
+          "view_count": 274233,
           "url": "https://www.youtube.com/watch?v=_gSOxvXdK-M",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 2902
+          "view_difference": 9424
         },
         {
           "rank": 22,
@@ -892,12 +892,12 @@
           "channel": "ONE N' ONLY TV",
           "thumbnail": "https://i.ytimg.com/vi/vXY2J_QLf9k/mqdefault.jpg",
           "published_at": "2026-12-17T12:00:52Z",
-          "view_count": 409418,
+          "view_count": 417408,
           "url": "https://www.youtube.com/watch?v=vXY2J_QLf9k",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 3305
+          "view_difference": 7990
         },
         {
           "rank": 23,
@@ -909,29 +909,29 @@
           "channel": "G PLANTS Rolledman sacks ",
           "thumbnail": "https://i.ytimg.com/vi/CPQsHL2OTaA/mqdefault.jpg",
           "published_at": "2026-12-18T07:20:25Z",
-          "view_count": 507738,
+          "view_count": 516438,
           "url": "https://www.youtube.com/watch?v=CPQsHL2OTaA",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 5955
+          "view_difference": 8700
         },
         {
           "rank": 24,
           "original_rank": 24,
           "source_type": "chart",
-          "video_id": "yiCVIT5q3Uw",
-          "title": "Stray Kids \"Irreplaceable\" M/V",
-          "artist": "JYP Entertainment",
-          "channel": "JYP Entertainment",
-          "thumbnail": "https://i.ytimg.com/vi/yiCVIT5q3Uw/mqdefault.jpg",
-          "published_at": "2026-12-17T05:00:01Z",
-          "view_count": 26328939,
-          "url": "https://www.youtube.com/watch?v=yiCVIT5q3Uw",
-          "rank_status": "SAME",
-          "rank_difference": 0,
+          "video_id": "vd4_d5r0OIQ",
+          "title": "MAZZEL / Get Up And Dance -from MAZZEL 1st Arena Tour 2026 \"Shall we hit the Banquet?\"-",
+          "artist": "MAZZEL",
+          "channel": "MAZZEL",
+          "thumbnail": "https://i.ytimg.com/vi/vd4_d5r0OIQ/mqdefault.jpg",
+          "published_at": "2026-12-19T12:00:13Z",
+          "view_count": 294596,
+          "url": "https://www.youtube.com/watch?v=vd4_d5r0OIQ",
+          "rank_status": "UP",
+          "rank_difference": 4,
           "view_status": "UP",
-          "view_difference": 197681
+          "view_difference": 10797
         },
         {
           "rank": 25,
@@ -943,16 +943,33 @@
           "channel": "Aぇ! group",
           "thumbnail": "https://i.ytimg.com/vi/XiVX5pqpsmE/mqdefault.jpg",
           "published_at": "2026-12-18T08:01:33Z",
-          "view_count": 296292,
+          "view_count": 303101,
           "url": "https://www.youtube.com/watch?v=XiVX5pqpsmE",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 3043
+          "view_difference": 6809
         },
         {
           "rank": 26,
           "original_rank": 26,
+          "source_type": "chart",
+          "video_id": "yiCVIT5q3Uw",
+          "title": "Stray Kids \"Irreplaceable\" M/V",
+          "artist": "JYP Entertainment",
+          "channel": "JYP Entertainment",
+          "thumbnail": "https://i.ytimg.com/vi/yiCVIT5q3Uw/mqdefault.jpg",
+          "published_at": "2026-12-17T05:00:01Z",
+          "view_count": 26464155,
+          "url": "https://www.youtube.com/watch?v=yiCVIT5q3Uw",
+          "rank_status": "DOWN",
+          "rank_difference": -2,
+          "view_status": "UP",
+          "view_difference": 135216
+        },
+        {
+          "rank": 27,
+          "original_rank": 27,
           "source_type": "chart",
           "video_id": "SyZQVKoWznM",
           "title": "YOASOBI「咲き誇れ」at 東京ドーム 【DOME TOUR 2026 超惑星】【第77回NHK紅白歌合戦 歌唱曲】",
@@ -960,16 +977,16 @@
           "channel": "YOASOBI",
           "thumbnail": "https://i.ytimg.com/vi/SyZQVKoWznM/mqdefault.jpg",
           "published_at": "2026-12-18T12:45:09Z",
-          "view_count": 954439,
+          "view_count": 967587,
           "url": "https://www.youtube.com/watch?v=SyZQVKoWznM",
-          "rank_status": "UP",
-          "rank_difference": 1,
+          "rank_status": "DOWN",
+          "rank_difference": -1,
           "view_status": "UP",
-          "view_difference": 10789
+          "view_difference": 13148
         },
         {
-          "rank": 27,
-          "original_rank": 27,
+          "rank": 28,
+          "original_rank": 28,
           "source_type": "chart",
           "video_id": "b2tM4bt4v24",
           "title": "星街すいせい - ビビデバ / THE FIRST TAKE",
@@ -977,29 +994,12 @@
           "channel": "THE FIRST TAKE",
           "thumbnail": "https://i.ytimg.com/vi/b2tM4bt4v24/mqdefault.jpg",
           "published_at": "2026-12-11T13:00:10Z",
-          "view_count": 5403391,
+          "view_count": 5415841,
           "url": "https://www.youtube.com/watch?v=b2tM4bt4v24",
           "rank_status": "DOWN",
           "rank_difference": -1,
           "view_status": "UP",
-          "view_difference": 11730
-        },
-        {
-          "rank": 28,
-          "original_rank": 28,
-          "source_type": "chart",
-          "video_id": "vd4_d5r0OIQ",
-          "title": "MAZZEL / Get Up And Dance -from MAZZEL 1st Arena Tour 2026 \"Shall we hit the Banquet?\"-",
-          "artist": "MAZZEL",
-          "channel": "MAZZEL",
-          "thumbnail": "https://i.ytimg.com/vi/vd4_d5r0OIQ/mqdefault.jpg",
-          "published_at": "2026-12-19T12:00:13Z",
-          "view_count": 283799,
-          "url": "https://www.youtube.com/watch?v=vd4_d5r0OIQ",
-          "rank_status": "UP",
-          "rank_difference": 1,
-          "view_status": "UP",
-          "view_difference": 4141
+          "view_difference": 12450
         },
         {
           "rank": 29,
@@ -1011,12 +1011,12 @@
           "channel": "ME:I",
           "thumbnail": "https://i.ytimg.com/vi/3pM6pz-oN_Y/mqdefault.jpg",
           "published_at": "2026-12-16T12:30:39Z",
-          "view_count": 912369,
+          "view_count": 920815,
           "url": "https://www.youtube.com/watch?v=3pM6pz-oN_Y",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 7547
+          "view_difference": 8446
         },
         {
           "rank": 30,
@@ -1028,15 +1028,15 @@
           "channel": "JO1",
           "thumbnail": "https://i.ytimg.com/vi/R7xuG7Ps_xk/mqdefault.jpg",
           "published_at": "2026-12-13T08:59:24Z",
-          "view_count": 516081,
+          "view_count": 519823,
           "url": "https://www.youtube.com/watch?v=R7xuG7Ps_xk",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 2184
+          "view_difference": 3742
         }
       ],
-      "updated_at": "2026-12-20T23:14:58+00:00"
+      "updated_at": "2026-12-21T02:10:41+00:00"
     },
     "global": {
       "country": "global",
@@ -1053,12 +1053,12 @@
           "channel": "YoungBoy Never Broke Again",
           "thumbnail": "https://i.ytimg.com/vi/mSeXTKI8Dzs/mqdefault.jpg",
           "published_at": "2026-12-14T22:33:34Z",
-          "view_count": 6530090,
+          "view_count": 6620938,
           "url": "https://www.youtube.com/watch?v=mSeXTKI8Dzs",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 125136
+          "view_difference": 90848
         },
         {
           "rank": 2,
@@ -1070,12 +1070,12 @@
           "channel": "Kodak Black",
           "thumbnail": "https://i.ytimg.com/vi/NtvF_KPUU-Y/mqdefault.jpg",
           "published_at": "2026-12-17T18:52:53Z",
-          "view_count": 2361694,
+          "view_count": 2442442,
           "url": "https://www.youtube.com/watch?v=NtvF_KPUU-Y",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 112187
+          "view_difference": 80748
         },
         {
           "rank": 3,
@@ -1087,12 +1087,12 @@
           "channel": "Natanael Cano",
           "thumbnail": "https://i.ytimg.com/vi/YtQfjSscRZA/mqdefault.jpg",
           "published_at": "2026-12-18T00:00:07Z",
-          "view_count": 6313849,
+          "view_count": 6587242,
           "url": "https://www.youtube.com/watch?v=YtQfjSscRZA",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 360268
+          "view_difference": 273393
         },
         {
           "rank": 4,
@@ -1104,12 +1104,12 @@
           "channel": "FUERZA REGIDA",
           "thumbnail": "https://i.ytimg.com/vi/eHeZ354hKsE/mqdefault.jpg",
           "published_at": "2026-12-17T01:00:08Z",
-          "view_count": 5022051,
+          "view_count": 5286894,
           "url": "https://www.youtube.com/watch?v=eHeZ354hKsE",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 394040
+          "view_difference": 264843
         },
         {
           "rank": 5,
@@ -1121,12 +1121,12 @@
           "channel": "YTB Fatt ",
           "thumbnail": "https://i.ytimg.com/vi/aOy2eaALf9M/mqdefault.jpg",
           "published_at": "2026-12-18T05:01:06Z",
-          "view_count": 472731,
+          "view_count": 497473,
           "url": "https://www.youtube.com/watch?v=aOy2eaALf9M",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 30957
+          "view_difference": 24742
         },
         {
           "rank": 6,
@@ -1138,33 +1138,16 @@
           "channel": "LOS DOS DE TAMAULIPAS - Topic",
           "thumbnail": "https://i.ytimg.com/vi/aqc7Le9biKA/mqdefault.jpg",
           "published_at": "2026-12-17T10:00:39Z",
-          "view_count": 632410,
+          "view_count": 655527,
           "url": "https://www.youtube.com/watch?v=aqc7Le9biKA",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 39621
+          "view_difference": 23117
         },
         {
           "rank": 7,
           "original_rank": 7,
-          "source_type": "chart",
-          "video_id": "yictJ7koMwM",
-          "title": "PREGÚNTALE",
-          "artist": "Edgar Barrera - Topic",
-          "channel": "Edgar Barrera - Topic",
-          "thumbnail": "https://i.ytimg.com/vi/yictJ7koMwM/mqdefault.jpg",
-          "published_at": "2026-12-15T00:05:05Z",
-          "view_count": 1907705,
-          "url": "https://www.youtube.com/watch?v=yictJ7koMwM",
-          "rank_status": "SAME",
-          "rank_difference": 0,
-          "view_status": "UP",
-          "view_difference": 52237
-        },
-        {
-          "rank": 8,
-          "original_rank": 8,
           "source_type": "chart",
           "video_id": "orEaBAoZoTk",
           "title": "Romeo Santos, Prince Royce - La Última Bachata (Official Video)",
@@ -1172,16 +1155,16 @@
           "channel": "Romeo Santos",
           "thumbnail": "https://i.ytimg.com/vi/orEaBAoZoTk/mqdefault.jpg",
           "published_at": "2026-12-17T19:59:10Z",
-          "view_count": 2824983,
+          "view_count": 2964068,
           "url": "https://www.youtube.com/watch?v=orEaBAoZoTk",
-          "rank_status": "SAME",
-          "rank_difference": 0,
+          "rank_status": "UP",
+          "rank_difference": 1,
           "view_status": "UP",
-          "view_difference": 202202
+          "view_difference": 139085
         },
         {
-          "rank": 9,
-          "original_rank": 9,
+          "rank": 8,
+          "original_rank": 8,
           "source_type": "chart",
           "video_id": "WaRaeA7RlGg",
           "title": "La Noche Perfecta",
@@ -1189,12 +1172,29 @@
           "channel": "Fuerza Regida - Topic",
           "thumbnail": "https://i.ytimg.com/vi/WaRaeA7RlGg/mqdefault.jpg",
           "published_at": "2026-12-15T18:32:09Z",
-          "view_count": 1100472,
+          "view_count": 1185490,
           "url": "https://www.youtube.com/watch?v=WaRaeA7RlGg",
-          "rank_status": "SAME",
-          "rank_difference": 0,
+          "rank_status": "UP",
+          "rank_difference": 1,
           "view_status": "UP",
-          "view_difference": 122114
+          "view_difference": 85018
+        },
+        {
+          "rank": 9,
+          "original_rank": 9,
+          "source_type": "chart",
+          "video_id": "yictJ7koMwM",
+          "title": "PREGÚNTALE",
+          "artist": "Edgar Barrera - Topic",
+          "channel": "Edgar Barrera - Topic",
+          "thumbnail": "https://i.ytimg.com/vi/yictJ7koMwM/mqdefault.jpg",
+          "published_at": "2026-12-15T00:05:05Z",
+          "view_count": 1936640,
+          "url": "https://www.youtube.com/watch?v=yictJ7koMwM",
+          "rank_status": "DOWN",
+          "rank_difference": -2,
+          "view_status": "UP",
+          "view_difference": 28935
         },
         {
           "rank": 10,
@@ -1206,12 +1206,12 @@
           "channel": "Gaelic Whispers",
           "thumbnail": "https://i.ytimg.com/vi/HsJEpOH20SU/mqdefault.jpg",
           "published_at": "2026-12-14T09:17:58Z",
-          "view_count": 823760,
+          "view_count": 873594,
           "url": "https://www.youtube.com/watch?v=HsJEpOH20SU",
-          "rank_status": "UP",
-          "rank_difference": 1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 76035
+          "view_difference": 49834
         },
         {
           "rank": 11,
@@ -1223,12 +1223,12 @@
           "channel": "Fuerza Regida - Topic",
           "thumbnail": "https://i.ytimg.com/vi/yJwkbD6beKc/mqdefault.jpg",
           "published_at": "2026-12-15T18:32:09Z",
-          "view_count": 1904739,
+          "view_count": 1946894,
           "url": "https://www.youtube.com/watch?v=yJwkbD6beKc",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 67986
+          "view_difference": 42155
         },
         {
           "rank": 12,
@@ -1240,12 +1240,12 @@
           "channel": "Squash",
           "thumbnail": "https://i.ytimg.com/vi/ZpCegSZwM7s/mqdefault.jpg",
           "published_at": "2026-12-17T00:05:31Z",
-          "view_count": 2379066,
+          "view_count": 2458769,
           "url": "https://www.youtube.com/watch?v=ZpCegSZwM7s",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 108561
+          "view_difference": 79703
         },
         {
           "rank": 13,
@@ -1257,12 +1257,12 @@
           "channel": "BigXthaPlug",
           "thumbnail": "https://i.ytimg.com/vi/QVlxd68Wqa0/mqdefault.jpg",
           "published_at": "2026-12-11T19:00:13Z",
-          "view_count": 1587977,
+          "view_count": 1615645,
           "url": "https://www.youtube.com/watch?v=QVlxd68Wqa0",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 41987
+          "view_difference": 27668
         },
         {
           "rank": 14,
@@ -1274,12 +1274,12 @@
           "channel": "Fredo Bang",
           "thumbnail": "https://i.ytimg.com/vi/uVJbAiQjSbs/mqdefault.jpg",
           "published_at": "2026-12-18T23:30:07Z",
-          "view_count": 318212,
+          "view_count": 334751,
           "url": "https://www.youtube.com/watch?v=uVJbAiQjSbs",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 23221
+          "view_difference": 16539
         },
         {
           "rank": 15,
@@ -1291,12 +1291,12 @@
           "channel": "BD628",
           "thumbnail": "https://i.ytimg.com/vi/uCl4gadbjHY/mqdefault.jpg",
           "published_at": "2026-12-18T05:00:06Z",
-          "view_count": 226239,
+          "view_count": 236336,
           "url": "https://www.youtube.com/watch?v=uCl4gadbjHY",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 14252
+          "view_difference": 10097
         },
         {
           "rank": 16,
@@ -1308,33 +1308,16 @@
           "channel": "JEEZY",
           "thumbnail": "https://i.ytimg.com/vi/I4lgL7W_NNA/mqdefault.jpg",
           "published_at": "2026-12-18T23:00:06Z",
-          "view_count": 393358,
+          "view_count": 407989,
           "url": "https://www.youtube.com/watch?v=I4lgL7W_NNA",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 22192
+          "view_difference": 14631
         },
         {
           "rank": 17,
           "original_rank": 17,
-          "source_type": "chart",
-          "video_id": "jc8Vi11Pn2E",
-          "title": "Jeezy - Pledge Allegiance (Official Visualizer)",
-          "artist": "JEEZY",
-          "channel": "JEEZY",
-          "thumbnail": "https://i.ytimg.com/vi/jc8Vi11Pn2E/mqdefault.jpg",
-          "published_at": "2026-12-18T05:00:37Z",
-          "view_count": 223966,
-          "url": "https://www.youtube.com/watch?v=jc8Vi11Pn2E",
-          "rank_status": "NEW",
-          "rank_difference": null,
-          "view_status": "NEW",
-          "view_difference": null
-        },
-        {
-          "rank": 18,
-          "original_rank": 18,
           "source_type": "chart",
           "video_id": "C0wD-cPkOjo",
           "title": "Racin' to the Grave",
@@ -1342,12 +1325,29 @@
           "channel": "Release - Topic",
           "thumbnail": "https://i.ytimg.com/vi/C0wD-cPkOjo/mqdefault.jpg",
           "published_at": "2026-12-17T10:01:54Z",
-          "view_count": 167756,
+          "view_count": 182146,
           "url": "https://www.youtube.com/watch?v=C0wD-cPkOjo",
           "rank_status": "UP",
-          "rank_difference": 2,
+          "rank_difference": 1,
           "view_status": "UP",
-          "view_difference": 16130
+          "view_difference": 14390
+        },
+        {
+          "rank": 18,
+          "original_rank": 18,
+          "source_type": "chart",
+          "video_id": "jc8Vi11Pn2E",
+          "title": "Jeezy - Pledge Allegiance (Official Visualizer)",
+          "artist": "JEEZY",
+          "channel": "JEEZY",
+          "thumbnail": "https://i.ytimg.com/vi/jc8Vi11Pn2E/mqdefault.jpg",
+          "published_at": "2026-12-18T05:00:37Z",
+          "view_count": 232628,
+          "url": "https://www.youtube.com/watch?v=jc8Vi11Pn2E",
+          "rank_status": "DOWN",
+          "rank_difference": -1,
+          "view_status": "UP",
+          "view_difference": 8662
         },
         {
           "rank": 19,
@@ -1359,33 +1359,16 @@
           "channel": "Tee Grizzley",
           "thumbnail": "https://i.ytimg.com/vi/u-TzjtCCrOU/mqdefault.jpg",
           "published_at": "2026-12-15T19:00:10Z",
-          "view_count": 984077,
+          "view_count": 997892,
           "url": "https://www.youtube.com/watch?v=u-TzjtCCrOU",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 19932
+          "view_difference": 13815
         },
         {
           "rank": 20,
           "original_rank": 20,
-          "source_type": "chart",
-          "video_id": "-Hi8eywg9cE",
-          "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard)",
-          "artist": "Justice - Topic",
-          "channel": "Justice - Topic",
-          "thumbnail": "https://i.ytimg.com/vi/-Hi8eywg9cE/mqdefault.jpg",
-          "published_at": "2026-12-12T00:53:19Z",
-          "view_count": 4081340,
-          "url": "https://www.youtube.com/watch?v=-Hi8eywg9cE",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
-          "view_status": "UP",
-          "view_difference": 63443
-        },
-        {
-          "rank": 21,
-          "original_rank": 21,
           "source_type": "chart",
           "video_id": "pquxFA0gqUQ",
           "title": "En Tu Mente",
@@ -1393,84 +1376,33 @@
           "channel": "Release - Topic",
           "thumbnail": "https://i.ytimg.com/vi/pquxFA0gqUQ/mqdefault.jpg",
           "published_at": "2026-12-18T05:02:47Z",
-          "view_count": 564960,
+          "view_count": 613747,
           "url": "https://www.youtube.com/watch?v=pquxFA0gqUQ",
           "rank_status": "UP",
-          "rank_difference": 2,
+          "rank_difference": 1,
           "view_status": "UP",
-          "view_difference": 62332
+          "view_difference": 48787
+        },
+        {
+          "rank": 21,
+          "original_rank": 21,
+          "source_type": "chart",
+          "video_id": "-Hi8eywg9cE",
+          "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard)",
+          "artist": "Justice - Topic",
+          "channel": "Justice - Topic",
+          "thumbnail": "https://i.ytimg.com/vi/-Hi8eywg9cE/mqdefault.jpg",
+          "published_at": "2026-12-12T00:53:19Z",
+          "view_count": 4117414,
+          "url": "https://www.youtube.com/watch?v=-Hi8eywg9cE",
+          "rank_status": "DOWN",
+          "rank_difference": -1,
+          "view_status": "UP",
+          "view_difference": 36074
         },
         {
           "rank": 22,
           "original_rank": 22,
-          "source_type": "chart",
-          "video_id": "hdpP_cEts5c",
-          "title": "LNMLDM - Hades66 (Official Video)",
-          "artist": "Hades 66",
-          "channel": "Hades 66",
-          "thumbnail": "https://i.ytimg.com/vi/hdpP_cEts5c/mqdefault.jpg",
-          "published_at": "2026-12-03T22:00:06Z",
-          "view_count": 22081577,
-          "url": "https://www.youtube.com/watch?v=hdpP_cEts5c",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
-          "view_status": "UP",
-          "view_difference": 278270
-        },
-        {
-          "rank": 23,
-          "original_rank": 23,
-          "source_type": "chart",
-          "video_id": "kSWGPxFDCuk",
-          "title": "Fly Away Pt. 2",
-          "artist": "Wale - Topic",
-          "channel": "Wale - Topic",
-          "thumbnail": "https://i.ytimg.com/vi/kSWGPxFDCuk/mqdefault.jpg",
-          "published_at": "2026-12-10T10:04:53Z",
-          "view_count": 429243,
-          "url": "https://www.youtube.com/watch?v=kSWGPxFDCuk",
-          "rank_status": "DOWN",
-          "rank_difference": -1,
-          "view_status": "UP",
-          "view_difference": 8430
-        },
-        {
-          "rank": 24,
-          "original_rank": 24,
-          "source_type": "chart",
-          "video_id": "aXaxQKDbyRM",
-          "title": "AL MILLÓN - Código FN, El Rabbanito (Video Oficial)",
-          "artist": "CÓDIGO FN",
-          "channel": "CÓDIGO FN",
-          "thumbnail": "https://i.ytimg.com/vi/aXaxQKDbyRM/mqdefault.jpg",
-          "published_at": "2026-12-11T05:00:08Z",
-          "view_count": 1759045,
-          "url": "https://www.youtube.com/watch?v=aXaxQKDbyRM",
-          "rank_status": "SAME",
-          "rank_difference": 0,
-          "view_status": "UP",
-          "view_difference": 57054
-        },
-        {
-          "rank": 25,
-          "original_rank": 25,
-          "source_type": "chart",
-          "video_id": "OZPo0WFrxk4",
-          "title": "PAYDAY",
-          "artist": "WICKED OUTSIDE - Topic",
-          "channel": "WICKED OUTSIDE - Topic",
-          "thumbnail": "https://i.ytimg.com/vi/OZPo0WFrxk4/mqdefault.jpg",
-          "published_at": "2026-12-18T00:02:44Z",
-          "view_count": 1162671,
-          "url": "https://www.youtube.com/watch?v=OZPo0WFrxk4",
-          "rank_status": "UP",
-          "rank_difference": 4,
-          "view_status": "UP",
-          "view_difference": 74995
-        },
-        {
-          "rank": 26,
-          "original_rank": 26,
           "source_type": "chart",
           "video_id": "O5D69ygDgQM",
           "title": "Sol",
@@ -1478,12 +1410,80 @@
           "channel": "Release - Topic",
           "thumbnail": "https://i.ytimg.com/vi/O5D69ygDgQM/mqdefault.jpg",
           "published_at": "2026-12-18T05:05:06Z",
-          "view_count": 660077,
+          "view_count": 762724,
           "url": "https://www.youtube.com/watch?v=O5D69ygDgQM",
           "rank_status": "UP",
           "rank_difference": 4,
           "view_status": "UP",
-          "view_difference": 106034
+          "view_difference": 102647
+        },
+        {
+          "rank": 23,
+          "original_rank": 23,
+          "source_type": "chart",
+          "video_id": "hdpP_cEts5c",
+          "title": "LNMLDM - Hades66 (Official Video)",
+          "artist": "Hades 66",
+          "channel": "Hades 66",
+          "thumbnail": "https://i.ytimg.com/vi/hdpP_cEts5c/mqdefault.jpg",
+          "published_at": "2026-12-03T22:00:06Z",
+          "view_count": 22262544,
+          "url": "https://www.youtube.com/watch?v=hdpP_cEts5c",
+          "rank_status": "DOWN",
+          "rank_difference": -1,
+          "view_status": "UP",
+          "view_difference": 180967
+        },
+        {
+          "rank": 24,
+          "original_rank": 24,
+          "source_type": "chart",
+          "video_id": "OZPo0WFrxk4",
+          "title": "PAYDAY",
+          "artist": "WICKED OUTSIDE - Topic",
+          "channel": "WICKED OUTSIDE - Topic",
+          "thumbnail": "https://i.ytimg.com/vi/OZPo0WFrxk4/mqdefault.jpg",
+          "published_at": "2026-12-18T00:02:44Z",
+          "view_count": 1209883,
+          "url": "https://www.youtube.com/watch?v=OZPo0WFrxk4",
+          "rank_status": "UP",
+          "rank_difference": 1,
+          "view_status": "UP",
+          "view_difference": 47212
+        },
+        {
+          "rank": 25,
+          "original_rank": 25,
+          "source_type": "chart",
+          "video_id": "kSWGPxFDCuk",
+          "title": "Fly Away Pt. 2",
+          "artist": "Wale - Topic",
+          "channel": "Wale - Topic",
+          "thumbnail": "https://i.ytimg.com/vi/kSWGPxFDCuk/mqdefault.jpg",
+          "published_at": "2026-12-10T10:04:53Z",
+          "view_count": 435122,
+          "url": "https://www.youtube.com/watch?v=kSWGPxFDCuk",
+          "rank_status": "DOWN",
+          "rank_difference": -2,
+          "view_status": "UP",
+          "view_difference": 5879
+        },
+        {
+          "rank": 26,
+          "original_rank": 26,
+          "source_type": "chart",
+          "video_id": "aXaxQKDbyRM",
+          "title": "AL MILLÓN - Código FN, El Rabbanito (Video Oficial)",
+          "artist": "CÓDIGO FN",
+          "channel": "CÓDIGO FN",
+          "thumbnail": "https://i.ytimg.com/vi/aXaxQKDbyRM/mqdefault.jpg",
+          "published_at": "2026-12-11T05:00:08Z",
+          "view_count": 1808412,
+          "url": "https://www.youtube.com/watch?v=aXaxQKDbyRM",
+          "rank_status": "DOWN",
+          "rank_difference": -2,
+          "view_status": "UP",
+          "view_difference": 49367
         },
         {
           "rank": 27,
@@ -1495,29 +1495,29 @@
           "channel": "Release - Topic",
           "thumbnail": "https://i.ytimg.com/vi/A5m6naJdDWU/mqdefault.jpg",
           "published_at": "2026-12-14T05:38:59Z",
-          "view_count": 402024,
+          "view_count": 409184,
           "url": "https://www.youtube.com/watch?v=A5m6naJdDWU",
           "rank_status": "SAME",
           "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 9407
+          "view_difference": 7160
         },
         {
           "rank": 28,
           "original_rank": 28,
           "source_type": "chart",
-          "video_id": "HddRXCXK-jk",
-          "title": "NoCap - Close The Curtains",
-          "artist": "NoCap",
-          "channel": "NoCap",
-          "thumbnail": "https://i.ytimg.com/vi/HddRXCXK-jk/mqdefault.jpg",
-          "published_at": "2026-12-11T00:37:02Z",
-          "view_count": 1078597,
-          "url": "https://www.youtube.com/watch?v=HddRXCXK-jk",
-          "rank_status": "DOWN",
-          "rank_difference": -3,
+          "video_id": "owz0bYK5L-M",
+          "title": "Real One’s Never Break",
+          "artist": "Marco Cartwright - Topic",
+          "channel": "Marco Cartwright - Topic",
+          "thumbnail": "https://i.ytimg.com/vi/owz0bYK5L-M/mqdefault.jpg",
+          "published_at": "2026-12-07T22:26:31Z",
+          "view_count": 504931,
+          "url": "https://www.youtube.com/watch?v=owz0bYK5L-M",
+          "rank_status": "UP",
+          "rank_difference": 2,
           "view_status": "UP",
-          "view_difference": 12686
+          "view_difference": 6449
         },
         {
           "rank": 29,
@@ -1529,32 +1529,32 @@
           "channel": "mgk",
           "thumbnail": "https://i.ytimg.com/vi/mkUF-ZHpb-0/mqdefault.jpg",
           "published_at": "2026-12-08T18:00:21Z",
-          "view_count": 2441245,
+          "view_count": 2455298,
           "url": "https://www.youtube.com/watch?v=mkUF-ZHpb-0",
-          "rank_status": "DOWN",
-          "rank_difference": -3,
+          "rank_status": "SAME",
+          "rank_difference": 0,
           "view_status": "UP",
-          "view_difference": 19741
+          "view_difference": 14053
         },
         {
           "rank": 30,
           "original_rank": 30,
           "source_type": "chart",
-          "video_id": "owz0bYK5L-M",
-          "title": "Real One’s Never Break",
-          "artist": "Marco Cartwright - Topic",
-          "channel": "Marco Cartwright - Topic",
-          "thumbnail": "https://i.ytimg.com/vi/owz0bYK5L-M/mqdefault.jpg",
-          "published_at": "2026-12-07T22:26:31Z",
-          "view_count": 498482,
-          "url": "https://www.youtube.com/watch?v=owz0bYK5L-M",
+          "video_id": "HddRXCXK-jk",
+          "title": "NoCap - Close The Curtains",
+          "artist": "NoCap",
+          "channel": "NoCap",
+          "thumbnail": "https://i.ytimg.com/vi/HddRXCXK-jk/mqdefault.jpg",
+          "published_at": "2026-12-11T00:37:02Z",
+          "view_count": 1089459,
+          "url": "https://www.youtube.com/watch?v=HddRXCXK-jk",
           "rank_status": "DOWN",
           "rank_difference": -2,
           "view_status": "UP",
-          "view_difference": 10551
+          "view_difference": 10862
         }
       ],
-      "updated_at": "2026-12-20T23:14:58+00:00"
+      "updated_at": "2026-12-21T02:10:41+00:00"
     }
   }
 }
